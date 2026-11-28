@@ -1,0 +1,28 @@
+# Meridian CreditSense Repository
+
+A prototype for an explainable algorithm to predict and assist in the credit approval process
+
+## Model comparison results
+
+Run `python src/model/2.1_base/2.1_baseline_model_comparison.py` after producing the
+interim train/test split. Each grid search fits preprocessing within five
+stratified training folds and selects by accuracy.
+Logistic regression compares unadjusted, balanced class weights, and SMOTENC
+at 0.5 and 0.75 minority-to-majority ratios; SMOTENC runs before one-hot
+encoding and only on training folds.
+
+`data/processed/cv_results.csv` records each candidate's cross-validation
+metrics, and `model_comparison.csv` contains baseline (no tuning) and best
+tuned rows per model, with accuracy, precision, F1, ROC AUC, balanced accuracy
+and best parameters. Baseline rows have no best parameters; recall remains
+available in the candidate CV results and final test metrics. The highest-accuracy row is evaluated once on the held-out test
+set in `selected_model_test_metrics.csv`. Use `--skip-test` during development;
+the existing test set has already been used by earlier comparisons, so a fresh
+holdout is needed for an independent final assessment.
+Accuracy alone can conceal missed defaults in an imbalanced dataset, so
+review recall and false negatives as well.
+
+Use `--models "Logistic regression"` to restrict the search, `--output-dir`
+to choose a different output location, and `--explain` to export permutation
+importance and logistic SHAP plots based on a training sample. These inspection
+plots are not held-out performance or fairness estimates.

@@ -1,0 +1,1201 @@
+sex,marital_status,residency_status,age_years,housing_status,default_within_24m
+Male,Divorced,Settled Status,35,Renting,0
+Male,Married,UK Citizen,44,Mortgage,0
+Male,Married,Settled Status,33,Living with family,0
+Female,Single,UK Citizen,38,Mortgage,0
+Female,Single,UK Citizen,50,Mortgage,0
+Male,Divorced,UK Citizen,53,Owner,0
+Female,Married,UK Citizen,36,Living with family,1
+Female,Married,UK Citizen,43,Mortgage,0
+Male,Married,UK Citizen,38,Renting,0
+Female,Married,UK Citizen,66,Mortgage,0
+Male,Divorced,Visa Holder,40,Living with family,0
+Male,Married,UK Citizen,43,Renting,0
+Male,Single,Visa Holder,53,Living with family,0
+Female,Married,UK Citizen,36,Mortgage,0
+Female,Single,UK Citizen,49,Renting,0
+Male,Divorced,UK Citizen,46,Renting,0
+Male,Single,UK Citizen,31,Mortgage,0
+Male,Married,Visa Holder,37,Mortgage,0
+Male,Married,UK Citizen,45,Mortgage,0
+Female,Married,Visa Holder,60,Renting,0
+Male,Married,UK Citizen,50,Mortgage,0
+Male,Single,UK Citizen,49,Mortgage,0
+Male,Married,UK Citizen,35,Owner,0
+Male,Single,UK Citizen,34,Living with family,0
+Female,Married,UK Citizen,41,Renting,1
+Female,Married,UK Citizen,46,Living with family,0
+Female,Divorced,Settled Status,39,Renting,0
+Female,Married,UK Citizen,48,Mortgage,0
+Female,Widowed,Visa Holder,58,Living with family,0
+Male,Married,UK Citizen,32,Renting,0
+Female,Married,UK Citizen,63,Renting,0
+Male,Married,Visa Holder,61,Renting,1
+Male,Single,Visa Holder,74,Renting,0
+Male,Married,UK Citizen,41,Mortgage,0
+Female,Single,UK Citizen,39,Owner,1
+Female,Married,Settled Status,40,Owner,1
+Female,Single,UK Citizen,38,Living with family,0
+Male,Married,Settled Status,51,Renting,1
+Female,Married,UK Citizen,31,Living with family,0
+Male,Married,UK Citizen,31,Renting,0
+Male,Married,Visa Holder,41,Renting,0
+Female,Divorced,UK Citizen,46,Mortgage,0
+Male,Single,UK Citizen,51,Living with family,0
+Female,Widowed,UK Citizen,47,Owner,1
+Female,Married,UK Citizen,54,Mortgage,0
+Female,Widowed,UK Citizen,50,Owner,0
+Male,Married,Settled Status,40,Mortgage,0
+Female,Divorced,UK Citizen,29,Mortgage,1
+Male,Single,UK Citizen,35,Renting,0
+Male,Single,UK Citizen,44,Owner,0
+Male,Single,UK Citizen,40,Renting,0
+Female,Single,UK Citizen,36,Renting,1
+Female,Single,UK Citizen,30,Renting,0
+Female,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,47,Living with family,1
+Female,Married,UK Citizen,46,Renting,0
+Female,Married,Settled Status,29,Renting,1
+Male,Married,UK Citizen,44,Owner,1
+Male,Married,UK Citizen,39,Renting,0
+Male,Single,UK Citizen,52,Owner,0
+Female,Married,UK Citizen,32,Renting,1
+Male,Single,UK Citizen,29,Renting,1
+Male,Married,UK Citizen,35,Owner,0
+Female,Married,UK Citizen,42,Owner,0
+Female,Divorced,UK Citizen,33,Living with family,0
+Female,Married,UK Citizen,40,Living with family,0
+Female,Single,Settled Status,38,Renting,0
+Female,Single,Settled Status,40,Renting,1
+Male,Married,UK Citizen,48,Mortgage,0
+Male,Married,UK Citizen,43,Renting,1
+Male,Married,Settled Status,40,Renting,1
+Female,Single,UK Citizen,46,Renting,0
+Female,Married,UK Citizen,30,Living with family,0
+Male,Divorced,UK Citizen,62,Mortgage,0
+Female,Divorced,UK Citizen,37,Mortgage,0
+Female,Married,UK Citizen,42,Owner,0
+Female,Married,UK Citizen,40,Mortgage,0
+Male,Single,UK Citizen,36,Renting,0
+Female,Married,UK Citizen,56,Living with family,0
+Female,Married,UK Citizen,34,Owner,0
+Female,Single,UK Citizen,34,Mortgage,0
+Female,Single,UK Citizen,33,Renting,0
+Male,Single,Settled Status,40,Living with family,1
+Female,Single,UK Citizen,27,Renting,1
+Female,Married,UK Citizen,36,Renting,1
+Male,Married,UK Citizen,45,Living with family,0
+Male,Married,UK Citizen,30,Renting,1
+Female,Married,UK Citizen,42,Renting,0
+Female,Married,UK Citizen,36,Renting,1
+Female,Married,Settled Status,46,Mortgage,0
+Male,Married,UK Citizen,40,Owner,0
+Male,Divorced,UK Citizen,38,Owner,0
+Male,Single,UK Citizen,29,Renting,0
+Male,Divorced,UK Citizen,40,Living with family,1
+Male,Married,Settled Status,54,Mortgage,0
+Female,Married,UK Citizen,51,Mortgage,1
+Female,Married,Settled Status,43,Living with family,0
+Male,Divorced,Visa Holder,30,Renting,1
+Male,Married,UK Citizen,62,Mortgage,0
+Female,Widowed,UK Citizen,37,Owner,0
+Male,Single,UK Citizen,41,Renting,0
+Male,Single,Settled Status,31,Mortgage,0
+Female,Married,Visa Holder,49,Renting,1
+Male,Married,Settled Status,53,Renting,1
+Male,Married,UK Citizen,39,Renting,0
+Female,Married,UK Citizen,49,Mortgage,0
+Female,Divorced,Visa Holder,65,Renting,0
+Female,Married,UK Citizen,33,Living with family,1
+Female,Divorced,UK Citizen,50,Mortgage,1
+Male,Married,UK Citizen,51,Mortgage,0
+Female,Married,UK Citizen,40,Living with family,1
+Female,Married,UK Citizen,53,Mortgage,0
+Female,Married,Settled Status,43,Renting,0
+Male,Married,Visa Holder,32,Living with family,0
+Female,Divorced,UK Citizen,33,Mortgage,0
+Male,Married,UK Citizen,62,Renting,0
+Male,Single,UK Citizen,41,Mortgage,0
+Female,Married,UK Citizen,34,Renting,0
+Female,Married,UK Citizen,44,Owner,0
+Female,Married,UK Citizen,55,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Female,Married,UK Citizen,47,Renting,0
+Male,Single,UK Citizen,25,Owner,1
+Female,Married,UK Citizen,45,Mortgage,0
+Female,Single,UK Citizen,48,Renting,1
+Female,Single,UK Citizen,44,Living with family,0
+Female,Married,UK Citizen,47,Mortgage,0
+Male,Divorced,UK Citizen,29,Renting,1
+Female,Single,UK Citizen,27,Renting,0
+Female,Married,Settled Status,38,Living with family,1
+Male,Single,UK Citizen,34,Mortgage,0
+Male,Married,UK Citizen,35,Renting,1
+Female,Married,Settled Status,33,Living with family,1
+Male,Married,UK Citizen,37,Renting,0
+Male,Widowed,UK Citizen,30,Living with family,0
+Male,Married,UK Citizen,25,Renting,0
+Female,Single,UK Citizen,35,Living with family,0
+Female,Married,UK Citizen,33,Mortgage,0
+Male,Single,UK Citizen,34,Renting,0
+Female,Married,Settled Status,42,Renting,0
+Male,Married,UK Citizen,41,Mortgage,0
+Male,Married,UK Citizen,69,Owner,0
+Male,Single,UK Citizen,28,Renting,0
+Female,Married,UK Citizen,42,Renting,0
+Male,Divorced,Settled Status,58,Renting,1
+Male,Single,UK Citizen,26,Owner,1
+Female,Married,Settled Status,48,Mortgage,0
+Female,Married,Settled Status,35,Renting,1
+Female,Divorced,UK Citizen,46,Renting,0
+Female,Widowed,UK Citizen,51,Mortgage,1
+Male,Single,UK Citizen,27,Living with family,0
+Male,Married,Settled Status,41,Owner,0
+Male,Married,UK Citizen,60,Renting,0
+Female,Married,UK Citizen,35,Renting,1
+Female,Married,UK Citizen,43,Renting,1
+Female,Married,UK Citizen,35,Mortgage,0
+Female,Married,UK Citizen,60,Renting,0
+Male,Single,UK Citizen,27,Mortgage,0
+Male,Married,UK Citizen,46,Mortgage,0
+Female,Single,UK Citizen,62,Renting,0
+Male,Divorced,UK Citizen,53,Owner,0
+Female,Divorced,UK Citizen,38,Living with family,1
+Male,Married,UK Citizen,68,Living with family,0
+Male,Single,UK Citizen,42,Renting,0
+Female,Married,UK Citizen,30,Renting,0
+Male,Divorced,UK Citizen,48,Renting,0
+Male,Single,UK Citizen,61,Renting,1
+Male,Single,UK Citizen,39,Renting,1
+Female,Married,UK Citizen,79,Mortgage,0
+Female,Married,UK Citizen,35,Mortgage,0
+Female,Married,UK Citizen,29,Renting,1
+Male,Single,Visa Holder,43,Renting,1
+Female,Single,UK Citizen,37,Owner,0
+Female,Married,UK Citizen,68,Mortgage,0
+Male,Married,UK Citizen,44,Mortgage,0
+Male,Single,UK Citizen,40,Renting,0
+Female,Divorced,UK Citizen,48,Owner,0
+Female,Single,UK Citizen,28,Mortgage,0
+Male,Married,UK Citizen,32,Renting,0
+Male,Married,UK Citizen,41,Renting,0
+Male,Single,UK Citizen,34,Living with family,0
+Male,Single,UK Citizen,42,Renting,0
+Male,Single,UK Citizen,43,Renting,0
+Male,Divorced,UK Citizen,49,Mortgage,0
+Female,Married,UK Citizen,38,Renting,1
+Female,Divorced,UK Citizen,60,Owner,0
+Male,Married,UK Citizen,36,Renting,0
+Female,Divorced,UK Citizen,48,Mortgage,1
+Male,Divorced,UK Citizen,54,Mortgage,0
+Female,Single,UK Citizen,34,Living with family,1
+Male,Married,UK Citizen,39,Mortgage,1
+Male,Married,Settled Status,53,Renting,0
+Male,Divorced,UK Citizen,60,Mortgage,0
+Male,Single,UK Citizen,41,Renting,0
+Male,Single,Visa Holder,55,Renting,0
+Male,Single,UK Citizen,52,Mortgage,0
+Male,Divorced,UK Citizen,46,Mortgage,0
+Female,Married,UK Citizen,42,Renting,1
+Female,Widowed,UK Citizen,48,Owner,0
+Male,Divorced,UK Citizen,48,Renting,1
+Male,Married,Visa Holder,59,Renting,0
+Female,Married,Settled Status,51,Living with family,0
+Female,Married,UK Citizen,40,Renting,1
+Female,Divorced,UK Citizen,38,Living with family,1
+Male,Single,Settled Status,35,Mortgage,0
+Female,Married,UK Citizen,48,Renting,0
+Male,Single,UK Citizen,31,Living with family,0
+Male,Single,UK Citizen,36,Renting,0
+Female,Single,UK Citizen,34,Mortgage,0
+Female,Married,UK Citizen,46,Mortgage,0
+Male,Married,Settled Status,72,Mortgage,1
+Male,Single,Visa Holder,27,Renting,1
+Male,Married,UK Citizen,34,Living with family,0
+Female,Married,UK Citizen,49,Renting,0
+Female,Divorced,UK Citizen,39,Mortgage,0
+Male,Single,UK Citizen,42,Living with family,0
+Female,Single,UK Citizen,49,Renting,1
+Female,Married,Visa Holder,47,Living with family,1
+Female,Single,UK Citizen,39,Renting,0
+Female,Single,UK Citizen,58,Renting,0
+Male,Single,UK Citizen,37,Living with family,0
+Female,Divorced,UK Citizen,34,Renting,0
+Male,Single,UK Citizen,30,Owner,0
+Male,Married,UK Citizen,46,Mortgage,0
+Female,Divorced,UK Citizen,41,Living with family,0
+Female,Married,Settled Status,45,Mortgage,1
+Female,Single,UK Citizen,37,Renting,1
+Female,Single,UK Citizen,29,Mortgage,0
+Male,Divorced,UK Citizen,32,Renting,0
+Male,Married,UK Citizen,38,Living with family,0
+Male,Married,UK Citizen,26,Renting,1
+Female,Single,UK Citizen,44,Renting,0
+Female,Married,Visa Holder,35,Renting,0
+Female,Single,Settled Status,28,Mortgage,0
+Male,Widowed,UK Citizen,31,Mortgage,1
+Male,Single,Settled Status,27,Mortgage,1
+Male,Married,UK Citizen,38,Renting,0
+Female,Divorced,UK Citizen,35,Owner,0
+Male,Married,UK Citizen,40,Renting,0
+Female,Married,Settled Status,38,Renting,1
+Female,Single,UK Citizen,35,Renting,1
+Male,Single,Visa Holder,37,Living with family,0
+Male,Divorced,Visa Holder,49,Living with family,0
+Female,Single,UK Citizen,38,Renting,1
+Male,Married,Settled Status,28,Mortgage,1
+Female,Married,Settled Status,49,Mortgage,0
+Female,Single,UK Citizen,35,Living with family,1
+Male,Single,UK Citizen,39,Renting,0
+Female,Married,UK Citizen,37,Renting,1
+Male,Single,UK Citizen,50,Mortgage,0
+Male,Divorced,UK Citizen,48,Renting,0
+Male,Divorced,UK Citizen,41,Living with family,0
+Male,Married,UK Citizen,43,Mortgage,0
+Male,Single,Visa Holder,47,Mortgage,0
+Male,Married,UK Citizen,49,Living with family,0
+Female,Married,UK Citizen,42,Renting,0
+Male,Married,UK Citizen,36,Renting,0
+Male,Divorced,UK Citizen,41,Renting,0
+Female,Single,UK Citizen,31,Renting,0
+Female,Married,UK Citizen,62,Mortgage,0
+Male,Divorced,UK Citizen,51,Renting,0
+Female,Married,UK Citizen,34,Renting,0
+Male,Married,UK Citizen,49,Renting,1
+Male,Single,UK Citizen,42,Renting,0
+Male,Divorced,UK Citizen,79,Mortgage,0
+Female,Married,UK Citizen,41,Renting,0
+Female,Married,UK Citizen,34,Living with family,0
+Female,Married,UK Citizen,48,Renting,1
+Male,Married,UK Citizen,35,Mortgage,0
+Female,Married,UK Citizen,58,Mortgage,0
+Male,Married,UK Citizen,30,Owner,0
+Male,Single,UK Citizen,38,Renting,1
+Male,Divorced,UK Citizen,55,Owner,0
+Male,Married,UK Citizen,47,Mortgage,0
+Male,Divorced,UK Citizen,47,Renting,1
+Female,Divorced,Settled Status,40,Living with family,0
+Female,Married,UK Citizen,34,Renting,0
+Male,Married,UK Citizen,36,Renting,0
+Male,Married,UK Citizen,50,Mortgage,0
+Female,Married,UK Citizen,48,Renting,0
+Male,Married,UK Citizen,49,Mortgage,0
+Male,Married,Settled Status,49,Renting,0
+Female,Single,UK Citizen,49,Renting,0
+Female,Married,UK Citizen,44,Mortgage,0
+Male,Married,UK Citizen,54,Mortgage,0
+Female,Married,UK Citizen,35,Mortgage,0
+Male,Divorced,UK Citizen,55,Renting,1
+Female,Married,UK Citizen,69,Owner,1
+Male,Divorced,UK Citizen,34,Renting,0
+Female,Divorced,Settled Status,32,Renting,1
+Female,Single,UK Citizen,28,Living with family,0
+Female,Single,UK Citizen,43,Mortgage,0
+Male,Married,UK Citizen,39,Mortgage,0
+Female,Married,UK Citizen,45,Living with family,0
+Male,Married,UK Citizen,61,Renting,1
+Male,Divorced,UK Citizen,28,Renting,0
+Female,Single,Settled Status,34,Renting,0
+Male,Single,UK Citizen,28,Renting,0
+Male,Married,UK Citizen,32,Renting,0
+Male,Single,UK Citizen,41,Owner,0
+Male,Married,UK Citizen,41,Mortgage,0
+Female,Married,UK Citizen,45,Living with family,0
+Male,Single,UK Citizen,35,Living with family,0
+Male,Married,UK Citizen,51,Owner,0
+Female,Married,UK Citizen,41,Owner,0
+Male,Widowed,UK Citizen,48,Mortgage,0
+Female,Married,UK Citizen,51,Renting,1
+Female,Married,UK Citizen,39,Renting,1
+Female,Single,UK Citizen,41,Renting,1
+Female,Married,Visa Holder,38,Mortgage,0
+Male,Married,UK Citizen,43,Renting,1
+Female,Married,UK Citizen,33,Renting,0
+Female,Divorced,UK Citizen,39,Renting,1
+Male,Married,Settled Status,31,Renting,0
+Male,Single,UK Citizen,48,Mortgage,1
+Male,Married,UK Citizen,39,Renting,0
+Female,Married,UK Citizen,42,Mortgage,0
+Male,Divorced,Settled Status,46,Renting,1
+Male,Single,Settled Status,31,Renting,1
+Female,Married,UK Citizen,32,Living with family,0
+Male,Married,UK Citizen,41,Mortgage,0
+Female,Single,UK Citizen,34,Renting,1
+Female,Single,Visa Holder,27,Owner,0
+Male,Single,UK Citizen,61,Mortgage,0
+Male,Single,UK Citizen,45,Living with family,1
+Female,Divorced,UK Citizen,59,Owner,0
+Male,Married,UK Citizen,57,Mortgage,0
+Male,Single,UK Citizen,42,Renting,0
+Male,Married,UK Citizen,38,Mortgage,0
+Female,Married,Visa Holder,27,Living with family,0
+Female,Married,UK Citizen,32,Renting,0
+Female,Married,Settled Status,38,Owner,0
+Male,Single,Settled Status,34,Mortgage,1
+Female,Married,UK Citizen,55,Mortgage,0
+Female,Divorced,UK Citizen,48,Mortgage,0
+Female,Married,Visa Holder,38,Mortgage,1
+Male,Married,UK Citizen,43,Renting,1
+Male,Married,UK Citizen,32,Renting,0
+Male,Married,UK Citizen,52,Renting,0
+Male,Married,UK Citizen,55,Renting,1
+Male,Divorced,UK Citizen,52,Mortgage,0
+Male,Married,Settled Status,46,Mortgage,0
+Female,Married,UK Citizen,41,Mortgage,0
+Male,Single,UK Citizen,34,Mortgage,0
+Male,Single,UK Citizen,66,Renting,0
+Female,Married,Settled Status,54,Renting,0
+Female,Married,UK Citizen,50,Living with family,0
+Female,Divorced,Visa Holder,31,Living with family,1
+Male,Single,Visa Holder,31,Renting,0
+Female,Married,UK Citizen,36,Living with family,0
+Female,Single,UK Citizen,33,Mortgage,0
+Male,Married,UK Citizen,28,Owner,1
+Female,Single,UK Citizen,22,Renting,1
+Female,Married,Settled Status,38,Mortgage,0
+Female,Married,UK Citizen,23,Mortgage,0
+Female,Married,UK Citizen,29,Renting,1
+Male,Married,UK Citizen,56,Owner,1
+Female,Married,UK Citizen,28,Renting,0
+Male,Single,UK Citizen,36,Mortgage,1
+Male,Widowed,UK Citizen,59,Renting,0
+Female,Married,UK Citizen,49,Renting,0
+Female,Single,UK Citizen,45,Living with family,0
+Male,Married,Settled Status,33,Renting,0
+Male,Married,UK Citizen,45,Mortgage,0
+Female,Married,Settled Status,51,Mortgage,0
+Female,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,57,Owner,0
+Male,Single,UK Citizen,37,Renting,0
+Male,Single,UK Citizen,39,Renting,0
+Male,Single,UK Citizen,43,Renting,0
+Male,Married,UK Citizen,34,Renting,1
+Male,Married,UK Citizen,28,Renting,1
+Male,Single,UK Citizen,44,Living with family,0
+Male,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,35,Renting,0
+Female,Married,UK Citizen,37,Mortgage,0
+Male,Single,UK Citizen,53,Renting,0
+Female,Divorced,Settled Status,43,Renting,0
+Male,Single,Settled Status,34,Renting,0
+Male,Divorced,UK Citizen,43,Mortgage,0
+Female,Single,Settled Status,27,Living with family,0
+Female,Single,Visa Holder,43,Renting,0
+Male,Married,UK Citizen,45,Renting,0
+Female,Married,UK Citizen,36,Renting,1
+Female,Married,Settled Status,63,Mortgage,1
+Female,Married,UK Citizen,31,Renting,1
+Male,Married,Visa Holder,49,Mortgage,0
+Female,Divorced,Settled Status,28,Renting,1
+Female,Married,UK Citizen,48,Renting,1
+Female,Married,UK Citizen,48,Mortgage,0
+Male,Widowed,UK Citizen,58,Mortgage,1
+Female,Single,UK Citizen,32,Mortgage,0
+Female,Married,UK Citizen,28,Renting,1
+Male,Divorced,Settled Status,43,Mortgage,0
+Female,Married,UK Citizen,34,Mortgage,0
+Male,Married,UK Citizen,49,Owner,0
+Female,Divorced,UK Citizen,38,Renting,0
+Male,Married,Settled Status,67,Mortgage,0
+Male,Divorced,UK Citizen,51,Mortgage,0
+Female,Married,UK Citizen,31,Living with family,0
+Male,Married,UK Citizen,43,Renting,1
+Male,Single,UK Citizen,29,Renting,0
+Female,Married,Settled Status,55,Mortgage,0
+Female,Married,UK Citizen,37,Renting,1
+Female,Married,UK Citizen,73,Owner,0
+Female,Married,UK Citizen,32,Renting,0
+Male,Single,UK Citizen,31,Living with family,0
+Female,Married,Settled Status,48,Mortgage,0
+Female,Married,UK Citizen,43,Mortgage,0
+Male,Single,UK Citizen,33,Renting,0
+Female,Single,UK Citizen,26,Renting,1
+Male,Divorced,Settled Status,31,Renting,0
+Male,Married,UK Citizen,63,Renting,0
+Female,Married,UK Citizen,57,Living with family,0
+Female,Divorced,UK Citizen,38,Renting,1
+Male,Married,UK Citizen,29,Renting,0
+Male,Married,Settled Status,51,Mortgage,0
+Female,Divorced,UK Citizen,51,Renting,1
+Male,Single,UK Citizen,27,Renting,0
+Female,Single,UK Citizen,58,Mortgage,0
+Male,Married,UK Citizen,36,Owner,0
+Male,Single,UK Citizen,44,Renting,1
+Male,Single,UK Citizen,42,Renting,0
+Female,Married,UK Citizen,48,Owner,0
+Male,Married,UK Citizen,46,Owner,0
+Male,Single,UK Citizen,48,Renting,0
+Male,Married,UK Citizen,38,Renting,0
+Female,Married,Visa Holder,35,Renting,1
+Male,Single,UK Citizen,41,Renting,1
+Female,Single,UK Citizen,32,Renting,0
+Male,Married,Settled Status,29,Renting,0
+Female,Single,UK Citizen,51,Owner,0
+Female,Divorced,Settled Status,52,Mortgage,0
+Female,Single,UK Citizen,27,Renting,0
+Male,Single,UK Citizen,31,Living with family,0
+Male,Single,UK Citizen,30,Mortgage,0
+Male,Married,UK Citizen,32,Renting,1
+Female,Married,Visa Holder,31,Renting,0
+Male,Married,UK Citizen,33,Renting,0
+Female,Married,UK Citizen,38,Renting,0
+Male,Married,UK Citizen,44,Renting,0
+Female,Married,UK Citizen,42,Mortgage,0
+Female,Divorced,UK Citizen,48,Mortgage,0
+Female,Single,UK Citizen,38,Renting,1
+Male,Married,UK Citizen,35,Renting,1
+Female,Single,UK Citizen,31,Renting,1
+Female,Married,UK Citizen,38,Renting,0
+Male,Married,UK Citizen,32,Mortgage,0
+Female,Married,UK Citizen,37,Renting,0
+Female,Married,UK Citizen,34,Renting,1
+Male,Single,UK Citizen,28,Renting,0
+Male,Married,UK Citizen,44,Renting,1
+Female,Widowed,UK Citizen,66,Mortgage,0
+Male,Married,Settled Status,40,Renting,1
+Female,Married,UK Citizen,38,Renting,0
+Male,Married,UK Citizen,43,Mortgage,0
+Female,Married,UK Citizen,36,Renting,1
+Male,Single,UK Citizen,41,Mortgage,0
+Male,Divorced,UK Citizen,59,Owner,0
+Male,Married,UK Citizen,45,Renting,0
+Male,Single,UK Citizen,32,Renting,0
+Male,Married,UK Citizen,43,Renting,0
+Male,Widowed,UK Citizen,59,Mortgage,0
+Male,Married,Settled Status,36,Mortgage,0
+Female,Married,UK Citizen,41,Renting,1
+Female,Single,UK Citizen,32,Renting,0
+Female,Divorced,UK Citizen,37,Renting,1
+Female,Single,UK Citizen,35,Renting,0
+Male,Married,Settled Status,34,Living with family,1
+Female,Married,UK Citizen,35,Mortgage,1
+Female,Married,UK Citizen,37,Mortgage,0
+Female,Single,UK Citizen,33,Living with family,0
+Female,Married,UK Citizen,25,Living with family,0
+Female,Married,Visa Holder,61,Renting,0
+Male,Married,UK Citizen,35,Living with family,0
+Female,Single,UK Citizen,44,Renting,1
+Male,Married,UK Citizen,38,Renting,1
+Female,Married,Visa Holder,32,Renting,0
+Female,Single,UK Citizen,38,Mortgage,0
+Female,Married,UK Citizen,43,Owner,0
+Male,Married,UK Citizen,52,Living with family,1
+Male,Married,UK Citizen,31,Mortgage,0
+Male,Divorced,UK Citizen,33,Mortgage,0
+Male,Single,Visa Holder,26,Renting,1
+Female,Divorced,UK Citizen,42,Renting,1
+Male,Married,Settled Status,44,Renting,0
+Male,Married,UK Citizen,33,Renting,1
+Female,Married,Settled Status,35,Renting,1
+Female,Married,Visa Holder,30,Renting,0
+Female,Divorced,UK Citizen,34,Renting,1
+Female,Married,UK Citizen,36,Renting,0
+Female,Divorced,Settled Status,47,Mortgage,1
+Female,Divorced,UK Citizen,45,Renting,0
+Male,Married,UK Citizen,35,Living with family,0
+Female,Divorced,UK Citizen,48,Mortgage,0
+Female,Single,Settled Status,23,Renting,0
+Female,Married,UK Citizen,62,Mortgage,0
+Female,Married,Settled Status,29,Renting,1
+Female,Divorced,UK Citizen,44,Mortgage,0
+Male,Single,UK Citizen,40,Mortgage,0
+Male,Married,UK Citizen,38,Mortgage,0
+Male,Married,UK Citizen,35,Mortgage,1
+Male,Married,Visa Holder,32,Living with family,1
+Male,Divorced,UK Citizen,53,Renting,1
+Male,Single,UK Citizen,42,Renting,0
+Male,Divorced,UK Citizen,51,Mortgage,0
+Male,Married,UK Citizen,38,Renting,0
+Male,Widowed,Settled Status,53,Owner,1
+Female,Married,UK Citizen,37,Renting,0
+Male,Single,UK Citizen,38,Mortgage,0
+Male,Married,UK Citizen,46,Renting,0
+Male,Married,UK Citizen,36,Living with family,0
+Male,Divorced,UK Citizen,41,Mortgage,0
+Male,Single,UK Citizen,40,Renting,0
+Female,Single,UK Citizen,28,Living with family,1
+Male,Married,UK Citizen,35,Renting,1
+Female,Single,UK Citizen,32,Living with family,0
+Female,Married,UK Citizen,40,Renting,0
+Female,Divorced,UK Citizen,48,Living with family,0
+Female,Divorced,Visa Holder,58,Renting,0
+Male,Divorced,UK Citizen,33,Owner,0
+Male,Divorced,UK Citizen,48,Owner,0
+Male,Married,UK Citizen,29,Living with family,1
+Female,Married,Settled Status,39,Living with family,1
+Male,Single,UK Citizen,42,Renting,1
+Male,Married,UK Citizen,31,Living with family,0
+Male,Single,Settled Status,39,Renting,0
+Male,Married,UK Citizen,28,Mortgage,0
+Male,Married,UK Citizen,30,Renting,0
+Female,Married,UK Citizen,45,Mortgage,0
+Male,Married,UK Citizen,30,Renting,0
+Female,Married,UK Citizen,44,Mortgage,0
+Female,Widowed,Visa Holder,46,Renting,0
+Male,Married,UK Citizen,60,Mortgage,0
+Female,Divorced,Settled Status,42,Renting,0
+Male,Married,UK Citizen,38,Renting,1
+Male,Divorced,UK Citizen,30,Living with family,0
+Female,Single,UK Citizen,36,Renting,0
+Male,Single,Settled Status,42,Renting,1
+Male,Married,UK Citizen,39,Living with family,1
+Female,Single,Settled Status,38,Renting,1
+Female,Divorced,UK Citizen,35,Renting,1
+Male,Married,Settled Status,29,Renting,0
+Male,Single,UK Citizen,42,Renting,0
+Male,Divorced,Settled Status,32,Renting,0
+Female,Single,UK Citizen,43,Renting,0
+Male,Single,UK Citizen,30,Renting,1
+Female,Married,UK Citizen,38,Living with family,0
+Female,Married,Settled Status,31,Living with family,0
+Male,Divorced,Visa Holder,41,Renting,0
+Male,Single,UK Citizen,48,Renting,1
+Male,Single,Settled Status,34,Renting,0
+Female,Single,UK Citizen,27,Renting,0
+Female,Married,UK Citizen,29,Renting,1
+Female,Single,UK Citizen,37,Mortgage,0
+Female,Divorced,UK Citizen,41,Renting,0
+Male,Married,Visa Holder,46,Renting,1
+Female,Married,UK Citizen,30,Renting,0
+Male,Married,Settled Status,47,Mortgage,0
+Female,Married,UK Citizen,52,Renting,1
+Male,Single,UK Citizen,46,Mortgage,0
+Female,Married,UK Citizen,61,Mortgage,0
+Female,Married,UK Citizen,38,Renting,0
+Male,Married,UK Citizen,57,Living with family,0
+Female,Married,Visa Holder,42,Living with family,0
+Male,Widowed,UK Citizen,52,Mortgage,0
+Male,Married,Settled Status,37,Renting,1
+Female,Married,UK Citizen,36,Renting,0
+Male,Divorced,UK Citizen,47,Mortgage,0
+Female,Married,Visa Holder,46,Mortgage,0
+Male,Single,UK Citizen,35,Living with family,0
+Male,Married,UK Citizen,58,Owner,0
+Male,Married,UK Citizen,35,Renting,0
+Female,Married,Settled Status,39,Renting,0
+Female,Married,UK Citizen,55,Mortgage,0
+Male,Married,UK Citizen,46,Renting,1
+Female,Divorced,UK Citizen,55,Renting,1
+Female,Widowed,UK Citizen,47,Owner,0
+Female,Single,UK Citizen,26,Renting,0
+Male,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,36,Renting,0
+Male,Married,UK Citizen,44,Renting,1
+Male,Single,Visa Holder,47,Living with family,0
+Female,Married,UK Citizen,47,Renting,1
+Female,Married,Visa Holder,28,Renting,0
+Female,Married,Settled Status,37,Renting,0
+Female,Divorced,UK Citizen,31,Renting,0
+Male,Married,Settled Status,29,Living with family,0
+Male,Married,UK Citizen,50,Renting,1
+Male,Married,UK Citizen,38,Renting,0
+Male,Single,Settled Status,52,Mortgage,0
+Male,Single,UK Citizen,37,Renting,1
+Male,Single,UK Citizen,30,Living with family,0
+Male,Single,Visa Holder,63,Mortgage,0
+Female,Single,UK Citizen,43,Mortgage,0
+Female,Married,UK Citizen,33,Mortgage,0
+Female,Married,UK Citizen,35,Living with family,0
+Male,Married,UK Citizen,29,Living with family,0
+Male,Divorced,Settled Status,34,Renting,0
+Female,Married,UK Citizen,32,Living with family,0
+Female,Married,UK Citizen,36,Mortgage,0
+Male,Single,UK Citizen,27,Living with family,0
+Female,Married,UK Citizen,30,Renting,1
+Male,Single,UK Citizen,36,Renting,1
+Male,Married,UK Citizen,52,Mortgage,0
+Female,Single,UK Citizen,49,Renting,0
+Male,Married,UK Citizen,31,Renting,0
+Female,Single,Settled Status,34,Renting,0
+Female,Married,UK Citizen,29,Living with family,1
+Male,Single,UK Citizen,42,Mortgage,0
+Male,Married,UK Citizen,41,Living with family,0
+Male,Married,UK Citizen,48,Mortgage,0
+Male,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,34,Renting,0
+Male,Married,UK Citizen,50,Owner,0
+Female,Married,UK Citizen,66,Renting,1
+Female,Single,UK Citizen,25,Renting,0
+Female,Married,Visa Holder,41,Owner,0
+Female,Married,UK Citizen,37,Mortgage,0
+Female,Single,UK Citizen,31,Renting,0
+Male,Single,Settled Status,45,Living with family,1
+Female,Divorced,UK Citizen,59,Renting,0
+Female,Married,UK Citizen,28,Renting,0
+Male,Divorced,UK Citizen,52,Mortgage,0
+Female,Married,UK Citizen,28,Renting,0
+Male,Married,UK Citizen,44,Renting,0
+Male,Married,UK Citizen,49,Mortgage,0
+Male,Married,UK Citizen,52,Owner,0
+Male,Married,UK Citizen,24,Mortgage,1
+Male,Single,UK Citizen,23,Renting,0
+Male,Divorced,UK Citizen,39,Mortgage,0
+Female,Married,UK Citizen,30,Living with family,0
+Male,Divorced,UK Citizen,32,Renting,0
+Female,Married,UK Citizen,55,Renting,0
+Female,Single,UK Citizen,28,Renting,1
+Male,Married,Settled Status,39,Living with family,0
+Female,Married,Settled Status,50,Renting,0
+Female,Widowed,UK Citizen,46,Mortgage,1
+Female,Single,UK Citizen,31,Renting,1
+Male,Single,Settled Status,35,Renting,1
+Male,Divorced,UK Citizen,72,Mortgage,0
+Female,Single,UK Citizen,40,Owner,0
+Male,Single,UK Citizen,32,Renting,0
+Female,Married,UK Citizen,48,Mortgage,0
+Female,Divorced,UK Citizen,43,Renting,1
+Male,Single,UK Citizen,37,Mortgage,0
+Female,Single,UK Citizen,53,Renting,0
+Female,Married,UK Citizen,42,Mortgage,0
+Female,Married,Visa Holder,45,Living with family,1
+Male,Married,UK Citizen,59,Renting,0
+Male,Married,UK Citizen,52,Mortgage,0
+Male,Married,UK Citizen,39,Renting,0
+Female,Single,UK Citizen,38,Renting,0
+Male,Single,UK Citizen,32,Living with family,0
+Female,Married,UK Citizen,43,Renting,0
+Male,Married,UK Citizen,38,Renting,0
+Male,Married,UK Citizen,37,Renting,0
+Male,Married,Visa Holder,66,Renting,0
+Female,Single,Visa Holder,39,Living with family,0
+Male,Married,Visa Holder,47,Renting,0
+Male,Single,UK Citizen,28,Renting,0
+Female,Widowed,UK Citizen,42,Renting,0
+Female,Married,Visa Holder,46,Living with family,0
+Male,Divorced,UK Citizen,52,Mortgage,0
+Male,Divorced,Settled Status,72,Mortgage,0
+Male,Divorced,UK Citizen,53,Renting,0
+Male,Married,UK Citizen,30,Renting,0
+Female,Married,UK Citizen,39,Renting,1
+Male,Married,UK Citizen,31,Renting,0
+Male,Single,UK Citizen,32,Renting,0
+Male,Single,UK Citizen,35,Renting,1
+Female,Married,UK Citizen,31,Mortgage,0
+Male,Single,Visa Holder,34,Renting,1
+Male,Single,UK Citizen,58,Owner,1
+Female,Married,UK Citizen,41,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Female,Single,UK Citizen,27,Renting,0
+Female,Married,UK Citizen,36,Living with family,0
+Female,Single,UK Citizen,31,Renting,1
+Female,Divorced,UK Citizen,59,Mortgage,0
+Female,Married,Settled Status,31,Mortgage,0
+Female,Married,UK Citizen,70,Mortgage,0
+Female,Married,UK Citizen,43,Mortgage,0
+Male,Divorced,UK Citizen,44,Renting,0
+Male,Single,UK Citizen,36,Living with family,0
+Female,Single,UK Citizen,33,Renting,0
+Female,Married,UK Citizen,37,Living with family,0
+Female,Divorced,UK Citizen,57,Mortgage,0
+Female,Married,UK Citizen,55,Mortgage,0
+Male,Married,UK Citizen,48,Mortgage,1
+Female,Married,UK Citizen,39,Renting,0
+Male,Divorced,UK Citizen,53,Renting,0
+Female,Married,UK Citizen,50,Living with family,0
+Male,Single,UK Citizen,31,Owner,0
+Female,Single,UK Citizen,30,Mortgage,1
+Female,Single,UK Citizen,36,Renting,0
+Male,Married,UK Citizen,44,Owner,0
+Female,Married,Settled Status,38,Mortgage,0
+Female,Divorced,UK Citizen,38,Mortgage,0
+Female,Married,UK Citizen,50,Renting,0
+Male,Married,UK Citizen,43,Owner,0
+Male,Single,UK Citizen,55,Mortgage,1
+Female,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,55,Renting,0
+Female,Divorced,UK Citizen,32,Renting,0
+Male,Married,Settled Status,40,Renting,1
+Male,Single,UK Citizen,42,Renting,0
+Female,Married,UK Citizen,53,Renting,1
+Male,Single,UK Citizen,41,Mortgage,0
+Female,Divorced,UK Citizen,31,Living with family,0
+Male,Married,UK Citizen,49,Mortgage,0
+Male,Married,UK Citizen,34,Mortgage,0
+Male,Divorced,Settled Status,47,Renting,0
+Male,Married,Visa Holder,51,Renting,0
+Male,Divorced,UK Citizen,32,Living with family,0
+Female,Married,UK Citizen,28,Mortgage,0
+Male,Single,UK Citizen,39,Renting,0
+Male,Single,Visa Holder,44,Mortgage,0
+Female,Divorced,UK Citizen,36,Renting,0
+Male,Single,UK Citizen,26,Living with family,0
+Female,Married,UK Citizen,47,Owner,0
+Female,Single,Settled Status,41,Renting,0
+Male,Single,Visa Holder,66,Renting,1
+Male,Married,UK Citizen,34,Owner,0
+Male,Single,UK Citizen,50,Renting,1
+Female,Single,UK Citizen,47,Mortgage,0
+Male,Divorced,UK Citizen,43,Renting,1
+Female,Single,Visa Holder,54,Renting,0
+Female,Married,Visa Holder,40,Mortgage,1
+Female,Married,UK Citizen,67,Mortgage,0
+Female,Married,Visa Holder,59,Renting,0
+Male,Married,Settled Status,46,Renting,0
+Male,Divorced,Settled Status,51,Mortgage,1
+Female,Single,UK Citizen,37,Renting,0
+Female,Divorced,UK Citizen,40,Mortgage,1
+Male,Married,UK Citizen,31,Renting,0
+Male,Married,UK Citizen,46,Mortgage,0
+Male,Single,UK Citizen,34,Renting,1
+Male,Married,UK Citizen,31,Mortgage,0
+Male,Married,Visa Holder,55,Living with family,0
+Female,Single,UK Citizen,57,Renting,0
+Male,Single,UK Citizen,40,Mortgage,0
+Male,Married,UK Citizen,28,Renting,0
+Male,Widowed,UK Citizen,48,Renting,1
+Female,Married,UK Citizen,34,Living with family,0
+Female,Married,Visa Holder,45,Living with family,0
+Female,Single,UK Citizen,38,Mortgage,0
+Male,Divorced,UK Citizen,31,Renting,1
+Female,Single,Settled Status,40,Mortgage,0
+Female,Divorced,UK Citizen,31,Renting,1
+Female,Married,UK Citizen,36,Renting,0
+Female,Married,UK Citizen,68,Renting,1
+Male,Married,UK Citizen,32,Renting,1
+Female,Single,UK Citizen,62,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Female,Married,Settled Status,31,Living with family,1
+Male,Married,Visa Holder,43,Renting,0
+Female,Single,UK Citizen,33,Renting,0
+Male,Married,Settled Status,52,Mortgage,0
+Male,Married,UK Citizen,37,Renting,1
+Male,Divorced,UK Citizen,44,Renting,1
+Female,Single,Settled Status,27,Renting,0
+Male,Married,UK Citizen,31,Renting,0
+Female,Married,Settled Status,76,Mortgage,0
+Female,Married,UK Citizen,48,Renting,0
+Male,Married,UK Citizen,51,Mortgage,0
+Female,Married,Visa Holder,48,Renting,1
+Female,Married,UK Citizen,49,Mortgage,0
+Female,Married,UK Citizen,30,Renting,1
+Female,Married,Visa Holder,41,Renting,0
+Female,Married,Settled Status,30,Mortgage,0
+Male,Single,UK Citizen,29,Renting,0
+Male,Divorced,UK Citizen,56,Mortgage,0
+Male,Married,Visa Holder,38,Renting,0
+Male,Single,Visa Holder,31,Living with family,0
+Male,Divorced,Visa Holder,45,Mortgage,0
+Female,Single,UK Citizen,40,Owner,0
+Female,Married,UK Citizen,39,Living with family,1
+Female,Married,Settled Status,35,Renting,1
+Female,Divorced,UK Citizen,49,Mortgage,0
+Female,Married,UK Citizen,36,Renting,0
+Female,Single,UK Citizen,39,Living with family,0
+Male,Single,UK Citizen,23,Renting,0
+Male,Married,UK Citizen,34,Renting,0
+Male,Married,UK Citizen,49,Mortgage,0
+Male,Married,UK Citizen,52,Mortgage,0
+Female,Married,UK Citizen,32,Renting,1
+Male,Married,UK Citizen,29,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Female,Married,UK Citizen,46,Renting,0
+Male,Single,UK Citizen,61,Renting,0
+Male,Single,UK Citizen,46,Renting,0
+Male,Married,UK Citizen,39,Mortgage,0
+Male,Divorced,UK Citizen,31,Mortgage,1
+Male,Single,UK Citizen,37,Owner,0
+Male,Married,UK Citizen,36,Living with family,1
+Male,Single,UK Citizen,36,Owner,1
+Female,Divorced,UK Citizen,32,Renting,1
+Male,Divorced,Settled Status,58,Renting,0
+Male,Divorced,UK Citizen,44,Living with family,0
+Male,Single,UK Citizen,41,Mortgage,0
+Female,Married,UK Citizen,54,Owner,0
+Male,Married,UK Citizen,34,Mortgage,0
+Male,Married,UK Citizen,60,Renting,0
+Female,Divorced,UK Citizen,57,Mortgage,0
+Female,Single,UK Citizen,34,Living with family,0
+Female,Married,UK Citizen,44,Renting,0
+Male,Divorced,Settled Status,63,Owner,0
+Female,Married,UK Citizen,42,Renting,0
+Male,Single,UK Citizen,45,Mortgage,0
+Female,Divorced,UK Citizen,44,Renting,0
+Male,Married,Settled Status,35,Owner,0
+Male,Married,UK Citizen,34,Renting,1
+Male,Divorced,UK Citizen,46,Mortgage,1
+Male,Married,Settled Status,59,Mortgage,0
+Male,Single,Settled Status,42,Renting,1
+Female,Divorced,UK Citizen,44,Living with family,0
+Female,Single,Visa Holder,31,Renting,1
+Male,Single,UK Citizen,48,Mortgage,0
+Female,Single,Visa Holder,49,Living with family,0
+Male,Married,UK Citizen,70,Mortgage,0
+Female,Married,UK Citizen,50,Owner,0
+Female,Single,Settled Status,42,Owner,0
+Male,Married,UK Citizen,32,Living with family,0
+Female,Divorced,UK Citizen,69,Mortgage,0
+Male,Single,Settled Status,43,Mortgage,0
+Female,Single,UK Citizen,34,Renting,1
+Male,Single,UK Citizen,40,Renting,1
+Male,Married,Settled Status,58,Owner,0
+Male,Married,UK Citizen,41,Mortgage,0
+Male,Married,UK Citizen,49,Living with family,1
+Male,Married,UK Citizen,34,Renting,1
+Female,Married,UK Citizen,45,Owner,0
+Female,Married,UK Citizen,37,Renting,1
+Male,Married,UK Citizen,51,Mortgage,0
+Male,Married,Settled Status,63,Renting,1
+Female,Divorced,UK Citizen,39,Renting,1
+Male,Married,UK Citizen,46,Mortgage,0
+Male,Widowed,UK Citizen,48,Owner,0
+Female,Married,UK Citizen,43,Renting,1
+Male,Married,UK Citizen,26,Renting,1
+Female,Single,Settled Status,44,Renting,0
+Female,Single,UK Citizen,26,Renting,1
+Male,Married,UK Citizen,43,Renting,1
+Female,Married,Visa Holder,48,Renting,0
+Female,Married,UK Citizen,35,Renting,0
+Male,Single,UK Citizen,26,Renting,0
+Female,Married,UK Citizen,64,Mortgage,0
+Male,Married,UK Citizen,44,Living with family,0
+Male,Married,UK Citizen,52,Renting,0
+Female,Single,UK Citizen,29,Renting,1
+Male,Married,Visa Holder,35,Renting,1
+Male,Divorced,Settled Status,64,Owner,0
+Female,Single,Visa Holder,25,Renting,1
+Male,Single,UK Citizen,32,Mortgage,0
+Male,Married,UK Citizen,36,Living with family,0
+Male,Married,UK Citizen,47,Renting,1
+Female,Married,UK Citizen,43,Mortgage,0
+Male,Married,UK Citizen,57,Mortgage,0
+Female,Married,UK Citizen,36,Mortgage,1
+Male,Married,Settled Status,50,Mortgage,1
+Male,Single,UK Citizen,52,Mortgage,0
+Female,Single,UK Citizen,37,Owner,0
+Female,Married,Visa Holder,38,Renting,0
+Male,Divorced,UK Citizen,28,Renting,0
+Female,Single,UK Citizen,54,Mortgage,0
+Female,Widowed,UK Citizen,40,Living with family,0
+Male,Married,UK Citizen,48,Owner,0
+Female,Married,UK Citizen,30,Living with family,0
+Male,Single,UK Citizen,27,Mortgage,0
+Female,Single,UK Citizen,29,Mortgage,0
+Female,Married,UK Citizen,37,Mortgage,0
+Male,Divorced,UK Citizen,40,Renting,0
+Male,Married,UK Citizen,68,Mortgage,0
+Male,Married,UK Citizen,48,Owner,0
+Female,Married,UK Citizen,41,Renting,0
+Female,Married,UK Citizen,38,Living with family,0
+Male,Married,UK Citizen,55,Mortgage,0
+Female,Divorced,Settled Status,77,Owner,0
+Female,Married,UK Citizen,42,Renting,1
+Male,Married,Visa Holder,52,Mortgage,0
+Female,Single,Settled Status,32,Renting,1
+Male,Single,UK Citizen,36,Living with family,0
+Male,Married,UK Citizen,33,Living with family,0
+Female,Divorced,Settled Status,34,Renting,0
+Male,Married,UK Citizen,30,Living with family,0
+Male,Married,UK Citizen,44,Renting,0
+Male,Married,UK Citizen,53,Owner,0
+Male,Single,UK Citizen,25,Mortgage,0
+Female,Married,UK Citizen,42,Owner,0
+Female,Married,UK Citizen,31,Living with family,0
+Female,Single,UK Citizen,32,Living with family,0
+Female,Single,UK Citizen,33,Renting,1
+Male,Single,UK Citizen,44,Renting,1
+Male,Single,UK Citizen,30,Mortgage,0
+Female,Married,UK Citizen,44,Renting,0
+Male,Married,Settled Status,32,Owner,0
+Male,Married,Settled Status,34,Renting,0
+Female,Single,Visa Holder,39,Renting,1
+Female,Divorced,UK Citizen,45,Renting,0
+Female,Divorced,UK Citizen,42,Renting,1
+Female,Divorced,UK Citizen,39,Living with family,0
+Male,Single,UK Citizen,36,Renting,0
+Female,Married,UK Citizen,26,Owner,0
+Female,Married,UK Citizen,34,Renting,1
+Female,Married,UK Citizen,57,Mortgage,1
+Male,Single,UK Citizen,27,Living with family,0
+Male,Divorced,UK Citizen,30,Living with family,0
+Female,Divorced,UK Citizen,34,Renting,0
+Female,Married,UK Citizen,52,Renting,0
+Female,Married,Settled Status,35,Renting,1
+Female,Married,UK Citizen,41,Renting,0
+Female,Married,Visa Holder,43,Renting,1
+Female,Divorced,UK Citizen,45,Renting,0
+Male,Divorced,UK Citizen,32,Renting,0
+Female,Single,UK Citizen,37,Renting,1
+Male,Divorced,UK Citizen,45,Renting,0
+Male,Divorced,UK Citizen,36,Mortgage,1
+Female,Single,UK Citizen,36,Renting,0
+Male,Married,UK Citizen,49,Mortgage,0
+Male,Married,UK Citizen,57,Mortgage,0
+Male,Married,UK Citizen,44,Renting,0
+Male,Single,UK Citizen,36,Renting,0
+Male,Married,UK Citizen,28,Renting,1
+Male,Single,UK Citizen,51,Mortgage,0
+Male,Married,UK Citizen,37,Mortgage,0
+Male,Divorced,UK Citizen,45,Renting,0
+Male,Married,UK Citizen,44,Living with family,0
+Female,Married,UK Citizen,33,Renting,0
+Male,Single,Settled Status,28,Renting,1
+Female,Divorced,UK Citizen,33,Renting,0
+Male,Married,UK Citizen,31,Mortgage,0
+Male,Divorced,UK Citizen,52,Owner,0
+Male,Married,Visa Holder,50,Renting,0
+Female,Married,UK Citizen,44,Mortgage,0
+Female,Married,Settled Status,49,Mortgage,0
+Male,Single,Settled Status,26,Renting,0
+Male,Married,UK Citizen,41,Living with family,0
+Male,Single,UK Citizen,37,Mortgage,0
+Male,Married,Visa Holder,29,Living with family,1
+Female,Married,Settled Status,42,Renting,0
+Male,Married,Settled Status,65,Owner,0
+Male,Married,Visa Holder,47,Renting,0
+Female,Divorced,Visa Holder,57,Renting,0
+Male,Divorced,Settled Status,44,Mortgage,0
+Female,Married,UK Citizen,28,Living with family,1
+Male,Divorced,UK Citizen,42,Renting,0
+Female,Single,UK Citizen,39,Renting,1
+Male,Single,Settled Status,37,Renting,0
+Female,Married,UK Citizen,37,Renting,1
+Male,Married,UK Citizen,44,Renting,0
+Female,Divorced,Settled Status,36,Renting,1
+Female,Single,UK Citizen,27,Renting,0
+Female,Divorced,UK Citizen,59,Owner,0
+Female,Single,UK Citizen,47,Mortgage,0
+Male,Married,Visa Holder,31,Renting,1
+Female,Single,UK Citizen,41,Mortgage,1
+Female,Single,Settled Status,39,Renting,0
+Female,Divorced,UK Citizen,53,Renting,0
+Female,Divorced,Visa Holder,72,Renting,0
+Female,Divorced,UK Citizen,35,Living with family,0
+Male,Single,Settled Status,32,Mortgage,0
+Male,Single,UK Citizen,35,Renting,0
+Female,Married,UK Citizen,51,Mortgage,0
+Male,Married,UK Citizen,39,Owner,0
+Male,Married,UK Citizen,28,Mortgage,1
+Female,Married,UK Citizen,42,Mortgage,0
+Male,Married,UK Citizen,38,Living with family,0
+Female,Married,UK Citizen,53,Mortgage,0
+Male,Married,UK Citizen,34,Mortgage,0
+Female,Married,Settled Status,47,Renting,0
+Male,Single,UK Citizen,40,Renting,0
+Male,Single,UK Citizen,58,Renting,0
+Female,Divorced,UK Citizen,41,Renting,1
+Female,Single,UK Citizen,42,Renting,0
+Male,Married,Settled Status,42,Renting,0
+Male,Married,Settled Status,46,Mortgage,0
+Female,Married,Settled Status,41,Renting,1
+Male,Single,UK Citizen,41,Living with family,0
+Male,Divorced,UK Citizen,35,Living with family,0
+Male,Married,UK Citizen,47,Renting,1
+Male,Married,UK Citizen,72,Mortgage,0
+Male,Divorced,UK Citizen,30,Renting,1
+Female,Married,UK Citizen,41,Renting,1
+Female,Single,UK Citizen,27,Mortgage,0
+Male,Single,UK Citizen,33,Renting,0
+Male,Married,UK Citizen,37,Renting,1
+Female,Married,UK Citizen,37,Renting,0
+Female,Single,UK Citizen,39,Renting,0
+Female,Married,UK Citizen,31,Renting,0
+Male,Married,Settled Status,48,Living with family,0
+Female,Single,UK Citizen,35,Renting,0
+Female,Single,UK Citizen,29,Renting,0
+Female,Widowed,Visa Holder,29,Living with family,1
+Male,Married,UK Citizen,46,Mortgage,0
+Male,Single,UK Citizen,44,Mortgage,0
+Male,Single,UK Citizen,37,Renting,0
+Male,Married,UK Citizen,38,Living with family,1
+Male,Married,UK Citizen,36,Renting,0
+Female,Married,UK Citizen,47,Mortgage,0
+Female,Single,UK Citizen,61,Mortgage,0
+Male,Married,UK Citizen,32,Renting,0
+Female,Married,UK Citizen,33,Owner,0
+Female,Single,UK Citizen,40,Mortgage,0
+Male,Married,UK Citizen,46,Mortgage,0
+Male,Married,UK Citizen,56,Living with family,0
+Male,Married,UK Citizen,47,Mortgage,0
+Female,Married,UK Citizen,61,Renting,0
+Male,Married,UK Citizen,46,Renting,0
+Female,Married,UK Citizen,35,Renting,1
+Male,Married,UK Citizen,36,Living with family,0
+Female,Married,UK Citizen,35,Living with family,0
+Female,Divorced,Visa Holder,33,Living with family,0
+Female,Married,UK Citizen,38,Mortgage,0
+Female,Married,UK Citizen,34,Mortgage,0
+Female,Married,UK Citizen,26,Renting,1
+Male,Married,UK Citizen,57,Mortgage,0
+Female,Married,UK Citizen,45,Renting,1
+Male,Single,UK Citizen,39,Living with family,1
+Female,Single,Visa Holder,40,Renting,0
+Male,Divorced,UK Citizen,36,Living with family,0
+Female,Married,UK Citizen,76,Mortgage,1
+Male,Married,UK Citizen,42,Mortgage,1
+Female,Divorced,Settled Status,34,Living with family,0
+Male,Single,UK Citizen,37,Owner,1
+Male,Married,UK Citizen,32,Mortgage,0
+Male,Single,UK Citizen,37,Mortgage,1
+Female,Married,UK Citizen,32,Mortgage,0
+Female,Married,UK Citizen,37,Renting,0
+Male,Single,UK Citizen,56,Owner,0
+Male,Married,UK Citizen,36,Mortgage,1
+Male,Married,UK Citizen,45,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Male,Married,UK Citizen,33,Living with family,0
+Male,Married,UK Citizen,47,Mortgage,0
+Male,Single,UK Citizen,40,Renting,1
+Female,Single,Visa Holder,29,Renting,1
+Female,Married,Visa Holder,50,Living with family,0
+Male,Single,Visa Holder,25,Owner,1
+Female,Married,UK Citizen,34,Mortgage,0
+Female,Married,UK Citizen,42,Renting,0
+Female,Single,UK Citizen,39,Renting,0
+Male,Married,Visa Holder,44,Renting,1
+Female,Married,UK Citizen,31,Renting,1
+Female,Divorced,Visa Holder,60,Living with family,1
+Male,Single,UK Citizen,44,Renting,0
+Female,Married,UK Citizen,46,Renting,1
+Male,Single,UK Citizen,28,Mortgage,0
+Female,Married,UK Citizen,45,Mortgage,0
+Female,Single,UK Citizen,22,Mortgage,0
+Male,Married,UK Citizen,41,Owner,0
+Female,Married,UK Citizen,38,Mortgage,0
+Female,Married,Settled Status,40,Renting,0
+Male,Single,UK Citizen,26,Renting,1
+Female,Married,Settled Status,58,Living with family,0
+Male,Divorced,Settled Status,52,Renting,1
+Male,Married,UK Citizen,33,Renting,0
+Female,Single,UK Citizen,37,Renting,0
+Female,Single,UK Citizen,27,Renting,0
+Male,Married,UK Citizen,79,Renting,0
+Male,Married,UK Citizen,35,Renting,1
+Male,Married,UK Citizen,36,Renting,1
+Female,Married,UK Citizen,39,Renting,0
+Female,Married,UK Citizen,44,Renting,0
+Female,Married,UK Citizen,44,Renting,0
+Female,Single,UK Citizen,37,Renting,0
+Male,Married,UK Citizen,30,Living with family,0
+Male,Married,UK Citizen,37,Living with family,0
+Male,Married,UK Citizen,52,Renting,0
+Male,Married,UK Citizen,52,Renting,0
+Female,Married,UK Citizen,35,Renting,0
+Female,Single,UK Citizen,30,Mortgage,1
+Female,Married,UK Citizen,30,Owner,0
+Female,Married,UK Citizen,32,Renting,0
+Male,Widowed,UK Citizen,45,Mortgage,0
+Male,Divorced,UK Citizen,38,Owner,0
+Female,Divorced,UK Citizen,54,Renting,0
+Female,Single,UK Citizen,27,Renting,1
+Female,Married,Visa Holder,59,Living with family,0
+Female,Married,UK Citizen,48,Renting,0
+Male,Married,UK Citizen,66,Renting,0
+Female,Divorced,Visa Holder,42,Living with family,0
+Female,Married,UK Citizen,38,Renting,1
+Male,Divorced,UK Citizen,59,Mortgage,0
+Female,Married,UK Citizen,28,Mortgage,0
+Male,Divorced,Settled Status,49,Renting,1
+Female,Married,Settled Status,56,Renting,0
+Male,Single,UK Citizen,35,Renting,0
+Female,Single,UK Citizen,44,Renting,0
+Male,Married,UK Citizen,27,Renting,1
+Female,Divorced,Visa Holder,52,Mortgage,0
+Female,Single,UK Citizen,38,Renting,0
+Female,Single,Settled Status,26,Living with family,0
+Female,Married,UK Citizen,49,Renting,1
+Male,Married,UK Citizen,70,Living with family,0
+Female,Single,Settled Status,44,Renting,0
+Female,Single,UK Citizen,72,Owner,0
+Female,Married,UK Citizen,38,Renting,1
+Female,Married,Settled Status,32,Living with family,0
+Female,Single,Settled Status,39,Living with family,0
+Female,Married,UK Citizen,36,Mortgage,0
+Female,Divorced,UK Citizen,64,Renting,0
+Male,Married,UK Citizen,42,Mortgage,0
+Female,Single,UK Citizen,58,Living with family,0
+Male,Divorced,Visa Holder,41,Owner,0
+Female,Married,UK Citizen,37,Renting,0
+Female,Married,UK Citizen,44,Renting,0
+Female,Married,UK Citizen,42,Living with family,0
+Male,Single,UK Citizen,37,Renting,0
+Female,Divorced,UK Citizen,45,Mortgage,0
+Male,Single,UK Citizen,55,Mortgage,0
+Female,Married,UK Citizen,43,Renting,0
+Male,Married,UK Citizen,37,Living with family,0
+Male,Married,UK Citizen,43,Mortgage,0
+Female,Married,Visa Holder,38,Mortgage,0
+Female,Married,UK Citizen,34,Renting,1
+Male,Single,Settled Status,46,Renting,0
+Male,Married,Settled Status,32,Renting,0
+Female,Single,UK Citizen,49,Renting,1
+Male,Married,Visa Holder,33,Renting,0
+Male,Married,UK Citizen,45,Owner,0
+Female,Married,Settled Status,36,Living with family,0
+Male,Single,UK Citizen,26,Renting,0
+Female,Single,UK Citizen,41,Renting,0
+Male,Single,UK Citizen,25,Renting,1
+Male,Single,UK Citizen,39,Mortgage,0
+Male,Married,UK Citizen,48,Mortgage,0
+Male,Married,UK Citizen,39,Renting,0
+Female,Divorced,UK Citizen,56,Mortgage,0
+Female,Married,UK Citizen,43,Renting,1
+Male,Single,UK Citizen,35,Renting,0
+Female,Married,Settled Status,38,Renting,0
+Female,Married,UK Citizen,40,Mortgage,0
+Male,Married,UK Citizen,42,Renting,1
+Female,Married,UK Citizen,39,Mortgage,0
+Female,Married,UK Citizen,34,Mortgage,0
+Female,Single,UK Citizen,66,Mortgage,0
+Female,Married,Visa Holder,66,Renting,1
+Female,Married,UK Citizen,32,Mortgage,1
+Male,Married,UK Citizen,48,Mortgage,0
+Male,Married,Settled Status,43,Renting,0
+Female,Married,Visa Holder,58,Renting,0
+Female,Married,UK Citizen,46,Renting,0
+Male,Married,UK Citizen,42,Renting,0
+Male,Single,UK Citizen,36,Renting,0
+Female,Married,UK Citizen,45,Renting,0
+Male,Single,UK Citizen,67,Owner,1
+Male,Married,UK Citizen,66,Mortgage,0
+Female,Married,UK Citizen,32,Mortgage,0
+Female,Married,Visa Holder,37,Renting,1
+Female,Married,UK Citizen,37,Renting,1
+Male,Single,UK Citizen,36,Mortgage,0
+Male,Single,UK Citizen,38,Mortgage,0
+Male,Married,Settled Status,46,Mortgage,0
+Male,Single,UK Citizen,41,Mortgage,1
+Male,Divorced,UK Citizen,56,Mortgage,0
+Male,Divorced,UK Citizen,34,Mortgage,0
+Female,Married,UK Citizen,29,Renting,0
+Male,Single,UK Citizen,35,Owner,0
+Male,Married,UK Citizen,45,Renting,1
+Male,Married,UK Citizen,49,Renting,0
+Male,Married,UK Citizen,53,Owner,0
+Male,Single,UK Citizen,33,Renting,0
+Female,Divorced,UK Citizen,50,Owner,0
+Female,Married,UK Citizen,39,Living with family,0
+Female,Single,UK Citizen,33,Mortgage,1
+Male,Married,UK Citizen,46,Mortgage,0
+Male,Married,UK Citizen,37,Living with family,0
+Male,Divorced,UK Citizen,55,Mortgage,0
+Male,Married,UK Citizen,36,Living with family,0
+Male,Married,UK Citizen,40,Mortgage,0
+Female,Married,UK Citizen,42,Mortgage,0
+Female,Single,Settled Status,44,Mortgage,0
+Male,Married,UK Citizen,68,Owner,0
+Male,Married,UK Citizen,44,Mortgage,0
+Male,Widowed,UK Citizen,49,Living with family,1
+Female,Married,UK Citizen,44,Owner,0
+Male,Married,UK Citizen,39,Mortgage,0
+Female,Single,Settled Status,35,Renting,0
+Female,Married,Visa Holder,42,Renting,1
+Female,Married,UK Citizen,28,Renting,1
+Male,Married,UK Citizen,47,Mortgage,0
+Female,Married,Settled Status,30,Living with family,0
+Male,Single,UK Citizen,33,Mortgage,0
+Male,Married,UK Citizen,59,Mortgage,0
+Male,Divorced,UK Citizen,52,Owner,0
+Female,Single,UK Citizen,34,Renting,0
+Male,Married,Visa Holder,53,Living with family,0
+Female,Widowed,UK Citizen,46,Renting,0
+Female,Married,Settled Status,79,Owner,0
+Male,Single,UK Citizen,78,Renting,0
+Female,Married,UK Citizen,67,Renting,1
+Male,Single,UK Citizen,30,Renting,0
+Male,Married,UK Citizen,52,Renting,0
+Female,Married,UK Citizen,27,Living with family,1
+Male,Married,UK Citizen,56,Living with family,0
+Female,Married,Settled Status,28,Renting,0
+Male,Married,UK Citizen,32,Renting,1
+Female,Divorced,UK Citizen,72,Mortgage,0
+Female,Single,UK Citizen,33,Living with family,1
