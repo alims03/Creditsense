@@ -2,8 +2,6 @@
   <img src="resources/logo.png" alt="Project Logo" width="200">
 </p>
 
-<h1 align="center">Project Name</h1>
-
 # Meridian CreditSense Repository
 
 A prototype for an explainable algorithm to predict and assist in the credit approval process
