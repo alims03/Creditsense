@@ -1,4 +1,4 @@
-![Project Logo](resources/logo.png
+![Project Logo](resources/logo.png)
 # Meridian CreditSense Repository
 
 A prototype for an explainable algorithm to predict and assist in the credit approval process
