@@ -1,4 +1,11 @@
-## 0.1.0 (2026-11-28)
+## [0.2.0](https://github.com/alims03/Creditsense/compare/v0.1.0...v0.2.0) (2026-12-01)
+
+
+### Features
+
+* Implemented feature engineering alongside hyperparamater tuning for model balanced accuracy. ([49c7283](https://github.com/alims03/Creditsense/commit/49c7283fca243229e91d73609b48db301826fe29))
+
+## [0.1.0](https://github.com/alims03/Creditsense/compare/276602bb337702639f36d022e92f394c81359410...v0.1.0) (2026-11-28)
 
 
 ### Bug Fixes
