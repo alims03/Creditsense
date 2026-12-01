@@ -1,2 +1,2 @@
-model,result_type,accuracy,roc_auc,recall,precision,f1,balanced_accuracy,true_negatives,false_positives,false_negatives,true_positives
-Gradient Boosting,Tuned,0.8225,0.8421964537791217,0.511400651465798,0.7136363636363636,0.5958254269449715,0.7204259696298755,830,63,150,157
+model,result_type,accuracy,roc_auc,recall,precision,f1,balanced_accuracy,true_negatives,false_positives,false_negatives,true_positives,threshold
+Gradient Boosting,Tuned,0.7916666666666666,0.8232433950633046,0.5635179153094463,0.5986159169550173,0.5805369127516778,0.7168093495920131,777,116,134,173,0.4

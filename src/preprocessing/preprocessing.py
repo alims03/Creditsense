@@ -107,7 +107,7 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
                     "monthly_expenses_gbp", "loan_amount_gbp",
                 }
             ]
-            self.scaled_columns_ += ["debt_to_income_ratio", "affordable_ratio", "repayment_burden_ratio"]
+            self.scaled_columns_ += ["debt_to_income_ratio", "repayment_burden_ratio", "negative_disposable_income"]
         if self.scale_numeric:
             self.scaler_ = StandardScaler().fit(model[self.scaled_columns_])
         return self
@@ -159,20 +159,12 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
             model["debt_to_income_ratio"] = (
                 model["existing_debt_gbp"] / model["annual_income_gbp"]
             )
-            model["affordable_ratio"] = (
-                model["monthly_expenses_gbp"] / model["annual_income_gbp"] * 12
-            )
             model["repayment_burden_ratio"] = (
                 model["loan_amount_gbp"] / model["loan_term_months"]
             ) / model["monthly_disposable_income_gbp"]
             model = model.drop(columns=[
                 "monthly_disposable_income_gbp"]
             )
-
-            """model = model.drop(columns=[
-                "existing_debt_gbp", "annual_income_gbp",
-                "monthly_expenses_gbp"]
-            )"""
         return model
 
     def transform_fairness(self, X):

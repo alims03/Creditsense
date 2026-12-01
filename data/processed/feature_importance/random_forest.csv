@@ -1,51 +1,54 @@
 feature,mean_auc_decrease,std
-remainder__annual_income_gbp,0.043498778925454396,0.003042069806181073
-remainder__existing_debt_gbp,0.004937845303867383,0.0008686016237571721
-remainder__num_late_payments_24m,0.0011785371126591172,0.00022370860823310712
-nominal__housing_status_Renting,0.0006030306669869701,0.00014406252457680287
-remainder__credit_history,0.0004984386259909046,0.0001017679704357576
-remainder__loan_term_months,0.00032678757306428,6.04808658430805e-05
-remainder__loan_amount_gbp,0.0002982624709743975,0.0001030275380931622
-remainder__monthly_expenses_gbp,0.00020968452237968283,0.00010713866534382965
-remainder__num_dependents,0.00010259027944594656,2.9051415793310613e-05
-remainder__months_in_current_job,7.006165425569311e-05,3.345847275694197e-05
-remainder__age_years,1.751541356393993e-05,1.755112290486106e-05
-remainder__years_at_current_address,1.3511890463591137e-05,8.007046200599054e-06
-remainder__savings_balance_gbp,2.001761550185499e-06,1.8724764726880712e-06
-nominal__checking_account_status_Overdrawn,4.4408920985006264e-17,5.438959822042074e-17
-nominal__loan_purpose_Holiday,4.4408920985006264e-17,5.438959822042074e-17
-nominal__checking_account_status_0 to 500 GBP,4.4408920985006264e-17,5.438959822042074e-17
-nominal__region_London,4.4408920985006264e-17,5.438959822042074e-17
-nominal__region_South East,4.4408920985006264e-17,5.438959822042074e-17
-remainder__has_savings_account,4.4408920985006264e-17,5.438959822042074e-17
-nominal__loan_purpose_Home improvement,2.2204460492503132e-17,4.440892098500627e-17
-nominal__loan_purpose_Debt consolidation,2.2204460492503132e-17,4.440892098500627e-17
-remainder__previous_application_declined,2.2204460492503132e-17,4.440892098500627e-17
-nominal__region_Northern Ireland,2.2204460492503132e-17,4.4408920985006264e-17
-nominal__loan_purpose_Car,2.2204460492503132e-17,4.4408920985006264e-17
-nominal__employment_status_Permanent,2.2204460492503132e-17,4.4408920985006264e-17
+remainder__repayment_burden_ratio,0.05945281848026265,0.0032096259926393676
+remainder__debt_to_income_ratio,0.0037127672351669585,0.0006158983913799084
+remainder__num_late_payments_24m,0.0018741492513411951,0.0004677578583112564
+remainder__annual_income_gbp,0.0013041476499319415,0.0002169130558665983
+remainder__credit_history,0.000855252622307634,0.0001786747399154854
+remainder__existing_debt_gbp,0.0003633197213547712,0.00011437444353149754
+remainder__months_in_current_job,0.00027574265353511593,7.372626655736917e-05
+remainder__loan_amount_gbp,0.00024371446873243662,6.787565791172485e-05
+remainder__years_at_current_address,7.056209464328944e-05,1.8278067066727843e-05
+remainder__loan_term_months,4.7541836816389346e-05,2.5271000826646086e-05
+remainder__monthly_expenses_gbp,3.252862519016464e-05,1.574598919304605e-05
+remainder__age_years,2.402113860193733e-05,2.5839399958796643e-05
+remainder__savings_balance_gbp,7.006165425527122e-06,6.210301888615446e-06
+nominal__housing_status_Renting,6.505725037997401e-06,4.6408932338083805e-06
+nominal__loan_purpose_Home improvement,4.4408920985006264e-17,5.438959822042074e-17
+nominal__region_Yorkshire,4.4408920985006264e-17,5.438959822042074e-17
+nominal__loan_purpose_Car,2.2204460492503132e-17,4.440892098500627e-17
+nominal__region_Midlands,2.2204460492503132e-17,4.4408920985006264e-17
+nominal__region_North East,2.2204460492503132e-17,4.440892098500627e-17
+nominal__region_Northern Ireland,2.2204460492503132e-17,4.440892098500627e-17
+nominal__region_London,2.2204460492503132e-17,4.4408920985006264e-17
+nominal__checking_account_status_Overdrawn,2.2204460492503132e-17,4.440892098500627e-17
+remainder__num_existing_credit_lines,2.2204460492503132e-17,4.440892098500627e-17
+remainder__previous_application_declined,2.2204460492503132e-17,4.4408920985006264e-17
+nominal__checking_account_status_500 GBP or more,2.2204460492503132e-17,4.440892098500627e-17
+nominal__checking_account_status_No account,2.2204460492503132e-17,4.440892098500627e-17
 nominal__loan_purpose_Business,2.2204460492503132e-17,4.440892098500627e-17
-nominal__employment_status_Fixed-term,2.2204460492503132e-17,4.440892098500627e-17
-nominal__region_Yorkshire,2.2204460492503132e-17,4.4408920985006264e-17
-nominal__region_South West,2.2204460492503132e-17,4.440892098500627e-17
-nominal__region_Wales,2.2204460492503132e-17,4.440892098500627e-17
-nominal__region_North East,2.2204460492503132e-17,4.4408920985006264e-17
-nominal__region_Scotland,2.2204460492503132e-17,4.4408920985006264e-17
-nominal__region_Midlands,2.2204460492503132e-17,4.440892098500627e-17
+nominal__loan_purpose_Education,2.2204460492503132e-17,4.440892098500627e-17
+nominal__housing_status_Owner,2.2204460492503132e-17,4.440892098500627e-17
+nominal__employment_status_Unemployed,2.2204460492503132e-17,4.4408920985006264e-17
+nominal__region_South West,0.0,0.0
+nominal__region_Scotland,0.0,0.0
 nominal__region_North West,0.0,0.0
-nominal__employment_status_Unemployed,0.0,0.0
-nominal__employment_status_Zero-hours,0.0,0.0
+nominal__region_South East,0.0,0.0
+nominal__employment_status_Fixed-term,0.0,0.0
+nominal__employment_status_Permanent,0.0,0.0
 nominal__employment_status_Retired,0.0,0.0
+nominal__loan_purpose_Holiday,0.0,0.0
+nominal__loan_purpose_Debt consolidation,0.0,0.0
 nominal__employment_status_Self-employed,0.0,0.0
-nominal__loan_purpose_Medical,0.0,0.0
-nominal__loan_purpose_Other,0.0,0.0
+nominal__employment_status_Zero-hours,0.0,0.0
+nominal__region_Wales,0.0,0.0
+nominal__checking_account_status_0 to 500 GBP,0.0,0.0
 nominal__housing_status_Living with family,0.0,0.0
+nominal__loan_purpose_Medical,0.0,0.0
+remainder__num_dependents,0.0,0.0
+nominal__loan_purpose_Other,0.0,0.0
 nominal__housing_status_Mortgage,0.0,0.0
-nominal__checking_account_status_No account,0.0,0.0
-nominal__checking_account_status_500 GBP or more,0.0,0.0
-nominal__housing_status_Owner,0.0,0.0
-nominal__loan_purpose_Education,0.0,0.0
-remainder__num_existing_credit_lines,0.0,0.0
-remainder__has_guarantor,0.0,0.0
+remainder__has_savings_account,0.0,0.0
 remainder__years_at_current_address_missing,0.0,0.0
+remainder__has_guarantor,0.0,0.0
+remainder__negative_disposable_income,0.0,0.0
 remainder__savings_balance_gbp_missing,0.0,0.0

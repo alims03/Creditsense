@@ -10,7 +10,7 @@ import pandas as pd
 from imblearn.over_sampling import SMOTENC
 from imblearn.pipeline import Pipeline
 from sklearn.base import clone
-from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
+from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier, HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.inspection import permutation_importance
 from sklearn.metrics import (
@@ -83,6 +83,10 @@ def make_searches(n_jobs=-1):
             GradientBoostingClassifier(random_state=32),
             {"classifier__n_estimators": [100, 200], "classifier__max_depth": [3, 5]},
         ),
+        "Hist Gradient Boosting": (
+            HistGradientBoostingClassifier(random_state=32),
+            {"classifier__max_iter": [100, 200], "classifier__max_depth": [3, 5]},
+        ),
     }
 
     searches = {}
@@ -101,9 +105,9 @@ def make_searches(n_jobs=-1):
     return searches
 
 
-def evaluate(estimator, X, y):
-    predictions = estimator.predict(X)
+def evaluate(estimator, X, y, threshold=0.4):
     probabilities = estimator.predict_proba(X)[:, 1]
+    predictions = (probabilities >= threshold).astype(int)
     tn, fp, fn, tp = confusion_matrix(y, predictions, labels=[0, 1]).ravel()
     return {
         "accuracy": accuracy_score(y, predictions),
@@ -114,6 +118,7 @@ def evaluate(estimator, X, y):
         "balanced_accuracy": balanced_accuracy_score(y, predictions),
         "true_negatives": tn, "false_positives": fp,
         "false_negatives": fn, "true_positives": tp,
+        "threshold": threshold,
     }
 
 
@@ -216,9 +221,9 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     pd.concat(candidates, ignore_index=True).to_csv(args.output_dir / "cv_results.csv", index=False)
     summary = pd.DataFrame(summaries)[[
-        "model", "result_type", "accuracy", "precision", "f1", "roc_auc",
+        "model", "result_type", "accuracy", "precision", "f1", "recall", "roc_auc",
         "balanced_accuracy", "best_params",
-    ]].sort_values("balanced_accuracy", ascending=False)
+    ]].sort_values("accuracy", ascending=False)
     summary.to_csv(args.output_dir / "model_comparison.csv", index=False)
     print(summary.to_string(index=False))
 
@@ -234,7 +239,7 @@ def main():
             estimator = searches[selected_model].best_estimator_
         test = pd.read_csv(REPO_ROOT / "data" / "interim" / "test.csv")
         validate_target(test)
-        metrics = evaluate(estimator, test.drop(columns=[TARGET]), test[TARGET])
+        metrics = evaluate(estimator, test.drop(columns=[TARGET]), test[TARGET], threshold=0.4)
         pd.DataFrame([{"model": selected_model, "result_type": selected["result_type"], **metrics}]).to_csv(
             args.output_dir / "selected_model_test_metrics.csv", index=False
         )

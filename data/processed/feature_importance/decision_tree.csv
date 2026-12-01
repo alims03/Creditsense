@@ -1,51 +1,54 @@
 feature,mean_auc_decrease,std
-remainder__annual_income_gbp,0.1953849387460966,0.010968142897442835
-nominal__housing_status_Renting,0.059856673873008324,0.009701617119425833
-remainder__credit_history,0.05407458563535918,0.006923815921530043
-remainder__monthly_expenses_gbp,0.050397850108095166,0.00677033676658352
-remainder__existing_debt_gbp,0.027565757866922946,0.007585640926676352
-remainder__loan_amount_gbp,0.01739230522860118,0.002798120766038595
-remainder__num_late_payments_24m,0.01361548162382904,0.005185902610420333
-remainder__months_in_current_job,0.009806629834254154,0.0036355051236990933
-remainder__savings_balance_gbp,0.007502101849627763,0.0029976618989695923
-remainder__loan_term_months,0.006987649131235507,0.004243114083763743
-nominal__employment_status_Zero-hours,0.003349447513812187,0.0014023430869392318
-remainder__years_at_current_address,0.0032243374169269147,0.0013892342335690016
-nominal__loan_purpose_Business,0.0032068220033630635,0.0015625617824699869
-nominal__region_Midlands,0.0,0.0
+remainder__repayment_burden_ratio,0.2410656377612299,0.006385271380439674
+remainder__credit_history,0.0594297982224357,0.00601583155331123
+remainder__debt_to_income_ratio,0.041834814636880414,0.004806965131374359
+remainder__num_late_payments_24m,0.014830550884778648,0.003903872242082739
+remainder__loan_amount_gbp,0.014154455921210651,0.003575680503510751
+remainder__age_years,0.011520137721194668,0.004556845404243477
+remainder__annual_income_gbp,0.01074445512050599,0.004738648598742536
+remainder__loan_term_months,0.007217351269116823,0.0022907521944954302
+remainder__monthly_expenses_gbp,0.004266254303787309,0.0013655816075914939
+nominal__region_South West,0.0037212747217551636,0.0019769310824848734
+remainder__months_in_current_job,0.002118364160461228,0.0006940128512943648
+remainder__num_dependents,0.001311153815357513,0.0
+nominal__region_Yorkshire,0.0,0.0
+nominal__region_Northern Ireland,0.0,0.0
+nominal__region_Scotland,0.0,0.0
 nominal__region_South East,0.0,0.0
-nominal__region_London,0.0,0.0
+nominal__region_Wales,0.0,0.0
+nominal__region_Midlands,0.0,0.0
 nominal__region_North East,0.0,0.0
 nominal__region_North West,0.0,0.0
-nominal__loan_purpose_Car,0.0,0.0
-nominal__employment_status_Unemployed,0.0,0.0
-nominal__employment_status_Retired,0.0,0.0
-nominal__employment_status_Self-employed,0.0,0.0
-nominal__employment_status_Permanent,0.0,0.0
-nominal__employment_status_Fixed-term,0.0,0.0
-nominal__region_Wales,0.0,0.0
-nominal__region_Yorkshire,0.0,0.0
-nominal__region_Scotland,0.0,0.0
-nominal__region_Northern Ireland,0.0,0.0
-nominal__region_South West,0.0,0.0
-nominal__loan_purpose_Debt consolidation,0.0,0.0
-nominal__loan_purpose_Medical,0.0,0.0
-nominal__loan_purpose_Other,0.0,0.0
+nominal__region_London,0.0,0.0
 nominal__loan_purpose_Holiday,0.0,0.0
 nominal__loan_purpose_Education,0.0,0.0
-remainder__num_dependents,0.0,0.0
-remainder__age_years,0.0,0.0
-nominal__checking_account_status_Overdrawn,0.0,0.0
+nominal__loan_purpose_Debt consolidation,0.0,0.0
+nominal__loan_purpose_Car,0.0,0.0
+nominal__loan_purpose_Business,0.0,0.0
+nominal__employment_status_Zero-hours,0.0,0.0
+nominal__employment_status_Unemployed,0.0,0.0
+nominal__employment_status_Self-employed,0.0,0.0
+nominal__employment_status_Retired,0.0,0.0
+nominal__employment_status_Permanent,0.0,0.0
+nominal__employment_status_Fixed-term,0.0,0.0
+nominal__housing_status_Renting,0.0,0.0
+nominal__checking_account_status_0 to 500 GBP,0.0,0.0
+nominal__loan_purpose_Home improvement,0.0,0.0
+nominal__loan_purpose_Other,0.0,0.0
+nominal__loan_purpose_Medical,0.0,0.0
 nominal__checking_account_status_No account,0.0,0.0
 nominal__checking_account_status_500 GBP or more,0.0,0.0
-nominal__checking_account_status_0 to 500 GBP,0.0,0.0
-nominal__housing_status_Owner,0.0,0.0
-nominal__housing_status_Mortgage,0.0,0.0
-nominal__loan_purpose_Home improvement,0.0,0.0
+nominal__checking_account_status_Overdrawn,0.0,0.0
 nominal__housing_status_Living with family,0.0,0.0
+nominal__housing_status_Mortgage,0.0,0.0
+nominal__housing_status_Owner,0.0,0.0
 remainder__num_existing_credit_lines,0.0,0.0
+remainder__years_at_current_address,0.0,0.0
 remainder__has_savings_account,0.0,0.0
+remainder__savings_balance_gbp,0.0,0.0
+remainder__existing_debt_gbp,0.0,0.0
 remainder__has_guarantor,0.0,0.0
-remainder__previous_application_declined,0.0,0.0
 remainder__years_at_current_address_missing,0.0,0.0
+remainder__previous_application_declined,0.0,0.0
+remainder__negative_disposable_income,0.0,0.0
 remainder__savings_balance_gbp_missing,0.0,0.0
