@@ -44,9 +44,11 @@ def validate_target(data):
 class CreditPreprocessor(TransformerMixin, BaseEstimator):
     """Impute and map raw predictors using statistics fitted on training rows."""
 
-    def __init__(self, affordability_features=False, scale_numeric=False):
+    def __init__(self, affordability_features=False, scale_numeric=False,
+                 ratio_features=False):
         self.affordability_features = affordability_features
         self.scale_numeric = scale_numeric
+        self.ratio_features = ratio_features
 
     def _validate(self, X):
         if not isinstance(X, pd.DataFrame):
@@ -97,6 +99,15 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
         self.scaled_columns_ = NUMERIC_COLUMNS.copy()
         if self.affordability_features:
             self.scaled_columns_.append("monthly_disposable_income_gbp")
+        if self.ratio_features:
+            self.scaled_columns_ = [
+                col for col in self.scaled_columns_
+                if col not in {
+                    "existing_debt_gbp", "annual_income_gbp",
+                    "monthly_expenses_gbp", "loan_amount_gbp",
+                }
+            ]
+            self.scaled_columns_ += ["debt_to_income_ratio", "affordable_ratio", "repayment_burden_ratio"]
         if self.scale_numeric:
             self.scaler_ = StandardScaler().fit(model[self.scaled_columns_])
         return self
@@ -133,6 +144,35 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
             model["monthly_disposable_income_gbp"] = (
                 model["annual_income_gbp"] / 12 - model["monthly_expenses_gbp"]
             )
+        if self.ratio_features:
+            if (model["annual_income_gbp"] <= 0).any() or (model["loan_amount_gbp"] <= 0).any():
+                raise ValueError("Income and loan amount must be positive for ratio features")
+
+            model["monthly_disposable_income_gbp"] = (
+                model["annual_income_gbp"] / 12 - model["monthly_expenses_gbp"]
+            )
+            model["negative_disposable_income"] = (
+                model["monthly_disposable_income_gbp"] <= 0
+            ).astype(int)
+            model["monthly_disposable_income_gbp"] = model["monthly_disposable_income_gbp"].clip(lower=1)
+            
+            model["debt_to_income_ratio"] = (
+                model["existing_debt_gbp"] / model["annual_income_gbp"]
+            )
+            model["affordable_ratio"] = (
+                model["monthly_expenses_gbp"] / model["annual_income_gbp"] * 12
+            )
+            model["repayment_burden_ratio"] = (
+                model["loan_amount_gbp"] / model["loan_term_months"]
+            ) / model["monthly_disposable_income_gbp"]
+            model = model.drop(columns=[
+                "monthly_disposable_income_gbp"]
+            )
+
+            """model = model.drop(columns=[
+                "existing_debt_gbp", "annual_income_gbp",
+                "monthly_expenses_gbp"]
+            )"""
         return model
 
     def transform_fairness(self, X):
@@ -171,7 +211,6 @@ def make_model_encoder():
         remainder="passthrough",
         sparse_threshold=0,
     )
-
 
 def prepare_audit_data(data, preprocessor=None):
     """Prepare unencoded audit predictors using training-fitted domain rules."""

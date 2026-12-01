@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 import sys
 
+import warnings
+from sklearn.exceptions import ConvergenceWarning
 import pandas as pd
 from imblearn.over_sampling import SMOTENC
 from imblearn.pipeline import Pipeline
@@ -18,6 +20,10 @@ from sklearn.metrics import (
 from sklearn.model_selection import GridSearchCV, StratifiedKFold, cross_validate
 from sklearn.tree import DecisionTreeClassifier
 from xgboost import XGBClassifier
+
+import warnings
+
+warnings.simplefilter("ignore")
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO_ROOT / "src" / "preprocessing"))
@@ -169,6 +175,7 @@ def main():
     parser.add_argument("--n-jobs", type=int, default=-1)
     parser.add_argument("--skip-test", action="store_true", help="Run CV only; do not read the test set")
     parser.add_argument("--explain", action="store_true", help="Export training-sample permutation and SHAP plots")
+    parser.add_argument("--ratio-features", action="store_true", help="Include ratio features in preprocessing")
     args = parser.parse_args()
 
     train = pd.read_csv(REPO_ROOT / "data" / "interim" / "train.csv")
@@ -176,6 +183,8 @@ def main():
     X = train.drop(columns=[TARGET])
     y = train[TARGET]
     searches = make_searches(n_jobs=args.n_jobs)
+    for search in searches.values():
+        search.estimator.set_params(preprocessing__ratio_features=args.ratio_features)
     names = args.models or list(searches)
     summaries = []
     candidates = []
@@ -200,12 +209,16 @@ def main():
         best.update({metric: result.loc[search.best_index_, f"mean_test_{metric}"] for metric in SCORING})
         summaries.append(best)
 
+        difference = {"model": name, "result_type": "Difference"}
+        difference.update({metric: best[metric] - baseline_result[metric] for metric in SCORING})
+        summaries.append(difference)
+
     args.output_dir.mkdir(parents=True, exist_ok=True)
     pd.concat(candidates, ignore_index=True).to_csv(args.output_dir / "cv_results.csv", index=False)
     summary = pd.DataFrame(summaries)[[
         "model", "result_type", "accuracy", "precision", "f1", "roc_auc",
         "balanced_accuracy", "best_params",
-    ]].sort_values("accuracy", ascending=False)
+    ]].sort_values("balanced_accuracy", ascending=False)
     summary.to_csv(args.output_dir / "model_comparison.csv", index=False)
     print(summary.to_string(index=False))
 
