@@ -1,3 +1,10 @@
+## [0.3.0](https://github.com/alims03/Creditsense/compare/v0.2.0...v0.3.0) (2026-12-01)
+
+
+### Features
+
+* Add Gradient Boosting model implementation and evaluation scripts ([f1f334b](https://github.com/alims03/Creditsense/commit/f1f334b277b0ff110c095eeecc59775663fc60d8))
+
 ## [0.2.0](https://github.com/alims03/Creditsense/compare/v0.1.0...v0.2.0) (2026-12-01)
 
 
