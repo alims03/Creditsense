@@ -154,6 +154,7 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
             model["negative_disposable_income"] = (
                 model["monthly_disposable_income_gbp"] <= 0
             ).astype(int)
+            
             model["monthly_disposable_income_gbp"] = model["monthly_disposable_income_gbp"].clip(lower=1)
             
             model["debt_to_income_ratio"] = (

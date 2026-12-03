@@ -26,7 +26,7 @@ import warnings
 warnings.simplefilter("ignore")
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(REPO_ROOT / "src" / "preprocessing"))
+sys.path.insert(0, str(REPO_ROOT / "src" / "stage_1_preprocessing"))
 from preprocessing import (  # noqa: E402
     TARGET, make_linear_preprocessor, make_model_encoder, make_tree_preprocessor,
     validate_target,
@@ -105,7 +105,7 @@ def make_searches(n_jobs=-1):
     return searches
 
 
-def evaluate(estimator, X, y, threshold=0.4):
+def evaluate(estimator, X, y, threshold=0.35):
     probabilities = estimator.predict_proba(X)[:, 1]
     predictions = (probabilities >= threshold).astype(int)
     tn, fp, fn, tp = confusion_matrix(y, predictions, labels=[0, 1]).ravel()
@@ -183,6 +183,8 @@ def main():
     parser.add_argument("--ratio-features", action="store_true", help="Include ratio features in preprocessing")
     args = parser.parse_args()
 
+    threshold = float(input("Enter threshold value: "))
+
     train = pd.read_csv(REPO_ROOT / "data" / "interim" / "train.csv")
     validate_target(train)
     X = train.drop(columns=[TARGET])
@@ -236,15 +238,20 @@ def main():
         if selected["result_type"] == "Baseline":
             estimator = clone(searches[selected_model].estimator).fit(X, y)
         else:
-            estimator = searches[selected_model].best_estimator_
+            estimator = clone(searches[selected_model].best_estimator_).fit(X, y)
         test = pd.read_csv(REPO_ROOT / "data" / "interim" / "test.csv")
         validate_target(test)
-        metrics = evaluate(estimator, test.drop(columns=[TARGET]), test[TARGET], threshold=0.4)
+        metrics = evaluate(estimator, test.drop(columns=[TARGET]), test[TARGET], threshold=threshold)
+        print(metrics)
+        estimator = searches[selected_model].best_estimator_
+        test = pd.read_csv(REPO_ROOT / "data" / "interim" / "test.csv")
+        validate_target(test)
+        metrics = evaluate(estimator, test.drop(columns=[TARGET]), test[TARGET], threshold=threshold)
         pd.DataFrame([{"model": selected_model, "result_type": selected["result_type"], **metrics}]).to_csv(
             args.output_dir / "selected_model_test_metrics.csv", index=False
         )
-        print(f"Final test evaluation for {selected['result_type']} {selected_model}: {metrics}")
-
+        formatted_metrics = "\n".join(f"{k}: {v}" for k, v in metrics.items())
+        print(f"Final test evaluation for {selected['result_type']} {selected_model}:\n{formatted_metrics}")
 
 if __name__ == "__main__":
     main()

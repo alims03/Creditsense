@@ -1,0 +1,54 @@
+feature,mean_auc_decrease,std
+remainder__repayment_burden_ratio,0.20338397790055246,0.005655935549089543
+remainder__debt_to_income_ratio,0.035016814797021324,0.0050446361013228485
+remainder__num_late_payments_24m,0.017470373929057502,0.001747481654660723
+remainder__annual_income_gbp,0.014083393386179855,0.002923043815827218
+remainder__months_in_current_job,0.013355753062695163,0.0007513902024377639
+remainder__credit_history,0.01209264152454157,0.0013422165714423856
+remainder__loan_amount_gbp,0.010333093121947256,0.0014266164293610152
+remainder__age_years,0.010149931940107293,0.0009853893617883924
+remainder__savings_balance_gbp,0.005000400352310042,0.000864093478193834
+remainder__monthly_expenses_gbp,0.004317799663704025,0.0006087083361845747
+remainder__loan_term_months,0.004283769717351271,0.0006821646819234612
+remainder__has_guarantor,0.004217711586195816,0.0007150618965003462
+remainder__existing_debt_gbp,0.003670229802225933,0.000564381395623815
+nominal__checking_account_status_Overdrawn,0.003336936504123611,0.0014391029799166166
+remainder__years_at_current_address,0.003003643206021267,0.00042776852794872703
+remainder__negative_disposable_income,0.00266234286171827,0.00029584451053953607
+remainder__previous_application_declined,0.0016304347826087584,0.00033369130881139546
+nominal__employment_status_Zero-hours,0.001318159980783018,0.0009483079935128186
+nominal__region_Wales,0.001252101849627607,0.00037004715831976423
+nominal__checking_account_status_No account,0.0012270798302505882,0.0003609337611156852
+remainder__num_existing_credit_lines,0.0011950516454479533,0.0003877608986836568
+nominal__loan_purpose_Home improvement,0.0009908719673312528,0.00022270440668461638
+nominal__loan_purpose_Debt consolidation,0.000988870205781045,0.00042207748695456205
+remainder__num_dependents,0.0008327328048682858,0.0001780217765979626
+nominal__region_North West,0.0003302906557770324,0.00021889333486694963
+nominal__region_Scotland,0.000329289775001973,0.0001023348589448578
+nominal__region_Northern Ireland,0.000278244855472809,8.454925166930837e-05
+nominal__region_South West,0.000182160301064882,0.00031875499316819995
+nominal__housing_status_Owner,0.00017215149331410994,0.00029994043982493716
+nominal__housing_status_Living with family,9.30819120826154e-05,6.30316538306519e-05
+nominal__region_Yorkshire,0.0,0.0
+nominal__region_South East,0.0,0.0
+nominal__employment_status_Retired,0.0,0.0
+nominal__employment_status_Permanent,0.0,0.0
+nominal__region_Midlands,0.0,0.0
+nominal__employment_status_Fixed-term,0.0,0.0
+nominal__loan_purpose_Business,0.0,0.0
+nominal__loan_purpose_Other,0.0,0.0
+nominal__checking_account_status_500 GBP or more,0.0,0.0
+nominal__loan_purpose_Holiday,0.0,0.0
+nominal__loan_purpose_Education,0.0,0.0
+nominal__employment_status_Self-employed,0.0,0.0
+nominal__employment_status_Unemployed,0.0,0.0
+nominal__loan_purpose_Car,0.0,0.0
+nominal__loan_purpose_Medical,0.0,0.0
+remainder__years_at_current_address_missing,0.0,0.0
+remainder__has_savings_account,0.0,0.0
+nominal__checking_account_status_0 to 500 GBP,0.0,0.0
+nominal__housing_status_Renting,0.0,0.0
+remainder__savings_balance_gbp_missing,0.0,0.0
+nominal__region_North East,-3.0026423252671465e-06,5.684791344848452e-05
+nominal__region_London,-4.003523100326589e-06,9.283944771645034e-05
+nominal__housing_status_Mortgage,-6.605813115547753e-05,0.0005911249647549886
