@@ -1,3 +1,10 @@
+## [0.4.0](https://github.com/alims03/Creditsense/compare/v0.3.0...v0.4.0) (2026-12-03)
+
+
+### Features
+
+* Added threshold adjustment and modified folder structure. ([8bc828c](https://github.com/alims03/Creditsense/commit/8bc828c102db449cb6601a9848557c62e16d1dc9))
+
 ## [0.3.0](https://github.com/alims03/Creditsense/compare/v0.2.0...v0.3.0) (2026-12-01)
 
 
