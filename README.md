@@ -6,6 +6,12 @@
 
 A prototype for an explainable algorithm to predict and assist in the credit approval process
 
+Model preprocessing excludes `sex`, `marital_status`, `residency_status`,
+`application_channel`, `region`, `loan_purpose`, `has_guarantor`, and
+`checking_account_status`, including their missingness indicators. These fields
+remain in the input schema and are available for auditing. Retrain saved models
+to apply the exclusions.
+
 ## Model comparison results
 
 Run `python src/model/2.1_base/2.1_baseline_model_comparison.py` after producing the

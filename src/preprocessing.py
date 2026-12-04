@@ -18,12 +18,16 @@ NUMERIC_COLUMNS = [
 ]
 NOMINAL_COLUMNS = [
     "region", "employment_status", "loan_purpose", "housing_status",
-    "checking_account_status",
+    "checking_account_status"
 ]
 BINARY_COLUMNS = ["has_savings_account", "has_guarantor", "previous_application_declined"]
 ORDINAL_COLUMNS = ["credit_history"]
 AUDIT_COLUMNS = ["sex", "marital_status", "residency_status", "age_years", "housing_status", TARGET]
-EXCLUDED_FROM_MODEL = ["sex", "marital_status", "residency_status", "application_channel"]
+EXCLUDED_FROM_MODEL = [
+    "sex", "marital_status", "residency_status", "application_channel",
+    "region", "loan_purpose", "has_guarantor", "checking_account_status", "number_of_dependents"
+]
+MODEL_NOMINAL_COLUMNS = [column for column in NOMINAL_COLUMNS if column not in EXCLUDED_FROM_MODEL]
 AUDIT_ONLY_CATEGORICAL_COLUMNS = ["sex", "marital_status", "residency_status", "application_channel"]
 PREDICTOR_COLUMNS = NUMERIC_COLUMNS + NOMINAL_COLUMNS + BINARY_COLUMNS + ORDINAL_COLUMNS + AUDIT_ONLY_CATEGORICAL_COLUMNS
 CREDIT_HISTORY_MAPPING = {
@@ -93,7 +97,7 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
         self.savings_median_ = df.loc[
             df["has_savings_account"].eq("Yes"), "savings_balance_gbp"
         ].median()
-        self.categories_ = {column: set(df[column].dropna()) for column in NOMINAL_COLUMNS}
+        self.categories_ = {column: set(df[column].dropna()) for column in MODEL_NOMINAL_COLUMNS}
         prepared = self._prepare(X)
         model = self._model_columns(prepared)
         self.scaled_columns_ = NUMERIC_COLUMNS.copy()
@@ -180,7 +184,10 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
                 warnings.warn(f"Unseen categories in {column} are encoded as all zeros", UserWarning, stacklevel=2)
         if self.scale_numeric:
             df[self.scaled_columns_] = self.scaler_.transform(df[self.scaled_columns_])
-        categorical = NOMINAL_COLUMNS + BINARY_COLUMNS + ORDINAL_COLUMNS
+        categorical = [
+            column for column in NOMINAL_COLUMNS + BINARY_COLUMNS + ORDINAL_COLUMNS
+            if column not in EXCLUDED_FROM_MODEL
+        ]
         categorical += [column for column in df if column.endswith("_missing")]
         for column in categorical:
             df[column] = df[column].astype("category")
@@ -200,7 +207,7 @@ def make_tree_preprocessor(affordability_features=False):
 def make_model_encoder():
     """One-hot encode nominal features after any categorical-aware sampling."""
     return ColumnTransformer(
-        [("nominal", OneHotEncoder(handle_unknown="ignore"), NOMINAL_COLUMNS)],
+        [("nominal", OneHotEncoder(handle_unknown="ignore"), MODEL_NOMINAL_COLUMNS)],
         remainder="passthrough",
         sparse_threshold=0,
     )
