@@ -30,3 +30,14 @@ Use `--models "Logistic regression"` to restrict the search, `--output-dir`
 to choose a different output location, and `--explain` to export permutation
 importance and logistic SHAP plots based on a training sample. These inspection
 plots are not held-out performance or fairness estimates.
+
+## Final Gradient Boosting model
+
+Run `python src/3.1_gradient_boosting_model.py` to fit Gradient Boosting once
+on all training data using `max_depth=3` and `n_estimators=200`, without a
+parameter search. It evaluates the model on the test set at a threshold of
+`0.33`. Use `--threshold`, `--no-ratio-features`, or `--skip-test` to adjust
+the run. The model, summary, and (unless skipped) test metrics are written to
+`data/processed/gradient_boosting/` by default; use `--output-dir` to choose
+another location. No cross-validation results are generated, and files from
+previous runs are not removed.

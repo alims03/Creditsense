@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 raw_data = pd.read_csv(REPO_ROOT / "data" / "raw" / "creditsense_applications.csv")
 train, test = train_test_split(
     raw_data,

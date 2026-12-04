@@ -25,8 +25,8 @@ import warnings
 
 warnings.simplefilter("ignore")
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(REPO_ROOT / "src" / "stage_1_preprocessing"))
+REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "src" ))
 from preprocessing import (  # noqa: E402
     TARGET, make_linear_preprocessor, make_model_encoder, make_tree_preprocessor,
     validate_target,

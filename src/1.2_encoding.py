@@ -6,7 +6,7 @@ import pandas as pd
 
 from preprocessing import AUDIT_COLUMNS, make_tree_preprocessor, prepare_audit_data, validate_target
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():

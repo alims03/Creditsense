@@ -14,7 +14,7 @@ def cramers_v(x, y):
     return np.sqrt((chi2 / n) / (min(r, k) - 1))
 
 # Resolve the data path from the repository, regardless of the working directory.
-repo_root = Path(__file__).resolve().parents[2]
+repo_root = Path(__file__).resolve().parents[1]
 df = prepare_audit_data(pd.read_csv(repo_root / "data" / "interim" / "train.csv"))
 
 # Correlation is defined for numeric columns; exclude categorical fields.
