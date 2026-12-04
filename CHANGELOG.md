@@ -4,7 +4,7 @@
 ### Features
 
 * Model implementation and folder structure organisation ([7f784a4](https://github.com/alims03/Creditsense/commit/7f784a4bc0da1a9352d2a67a54996c6079c00066))
-* *Created 3.1_gradient_boosting_model.py
+* *Created 3.1_gradient_boosting_model.py*
 *  *Changed main/src folder structure*
 
 ## [0.4.0](https://github.com/alims03/Creditsense/compare/v0.3.0...v0.4.0) (2026-12-03)
