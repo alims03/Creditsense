@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="resources/logo.png" alt="Project Logo" width="200">
+  <img src="resources/logo.png" alt="Project Logo" width="600">
 </p>
 
 # Meridian CreditSense Repository
