@@ -9,8 +9,7 @@ A prototype for an explainable algorithm to predict and assist in the credit app
 Model preprocessing excludes `sex`, `marital_status`, `residency_status`,
 `application_channel`, `region`, `loan_purpose`, `has_guarantor`, and
 `checking_account_status`, including their missingness indicators. These fields
-remain in the input schema and are available for auditing. Retrain saved models
-to apply the exclusions.
+remain in the fairness screening output and are available for auditing. The models are 
 
 ## Model comparison results
 
@@ -40,10 +39,9 @@ plots are not held-out performance or fairness estimates.
 ## Final Gradient Boosting model
 
 Run `python src/3.1_gradient_boosting_model.py` to fit Gradient Boosting once
-on all training data using `max_depth=3` and `n_estimators=200`, without a
+with the best parameters determined for the available dataset:`max_depth=3` and `n_estimators=200`, without a
 parameter search. It evaluates the model on the test set at a threshold of
-`0.33`. Use `--threshold`, `--no-ratio-features`, or `--skip-test` to adjust
-the run. The model, summary, and (unless skipped) test metrics are written to
+`0.33`. Use `--threshold`, or `--skip-test` to adjust
+the run; '--ratio-features' is enabled by default. The model, summary, and (unless skipped) test metrics are written to
 `data/processed/gradient_boosting/` by default; use `--output-dir` to choose
-another location. No cross-validation results are generated, and files from
-previous runs are not removed.
+another location. Consecutive run outcomes are appended for threshold analysis.
