@@ -25,7 +25,7 @@ ORDINAL_COLUMNS = ["credit_history"]
 AUDIT_COLUMNS = ["sex", "marital_status", "residency_status", "age_years", "housing_status", TARGET]
 EXCLUDED_FROM_MODEL = [
     "sex", "marital_status", "residency_status", "application_channel",
-    "region", "loan_purpose", "has_guarantor", "checking_account_status", "number_of_dependents"
+    "region", "loan_purpose", "has_guarantor", "checking_account_status", "num_dependents"
 ]
 MODEL_NOMINAL_COLUMNS = [column for column in NOMINAL_COLUMNS if column not in EXCLUDED_FROM_MODEL]
 AUDIT_ONLY_CATEGORICAL_COLUMNS = ["sex", "marital_status", "residency_status", "application_channel"]

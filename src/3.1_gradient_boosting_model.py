@@ -64,6 +64,25 @@ def evaluate(estimator, X, y, threshold):
     }
 
 
+def append_csv(dataframe, path):
+    if path.exists() and path.stat().st_size > 0:
+        existing = pd.read_csv(path)
+        columns = list(existing.columns)
+        columns.extend(column for column in dataframe.columns if column not in columns)
+        if columns != list(dataframe.columns):
+            pd.concat([existing, dataframe], ignore_index=True).reindex(
+                columns=columns
+            ).to_csv(path, index=False)
+            return
+
+    dataframe.to_csv(
+        path,
+        mode="a",
+        header=not path.exists() or path.stat().st_size == 0,
+        index=False,
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -98,10 +117,6 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     joblib.dump(model, args.output_dir / "gradient_boosting_model.joblib")
 
-    summary = {
-        "model": "Gradient Boosting",
-        "best_params": str(BEST_PARAMS),
-    }
     reported_metrics = {"best_params": BEST_PARAMS}
 
     if not args.skip_test:
@@ -113,16 +128,16 @@ def main():
             test[TARGET],
             threshold=args.threshold,
         )
-        pd.DataFrame([{"model": "Gradient Boosting", **metrics}]).to_csv(
+        append_csv(
+            pd.DataFrame([{
+                "model": "Gradient Boosting",
+                "best_params": str(BEST_PARAMS),
+                **metrics,
+            }]),
             args.output_dir / "gradient_boosting_test_metrics.csv",
-            index=False,
         )
-        summary.update({f"test_{name}": value for name, value in metrics.items()})
         reported_metrics.update(metrics)
-    pd.DataFrame([summary]).to_csv(
-        args.output_dir / "gradient_boosting_summary.csv",
-        index=False,
-    )
+
     formatted_metrics = "\n".join(f"{k}: {v}" for k, v in reported_metrics.items())
     result_title = (
         "Final test evaluation for Gradient Boosting"
