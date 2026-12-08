@@ -16,7 +16,6 @@ from preprocessing import (
     validate_target,
 )
 
-
 def association(feature, group):
     pairs = pd.DataFrame({"feature": feature, "group": group}).dropna()
 
