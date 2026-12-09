@@ -11,9 +11,11 @@ Model preprocessing excludes `sex`, `marital_status`, `residency_status`,
 `checking_account_status`, including their missingness indicators. These fields
 remain in the fairness screening output and are available for auditing. The models are 
 
+Run `python src/1.0_pipeline.py` to begin the initial preprocessing and fairness screening
+
 ## Model comparison results
 
-Run `python src/model/2.1_base/2.1_baseline_model_comparison.py` after producing the
+Run `python src/2.1_model_comparison.py` after producing the
 interim train/test split. Each grid search fits preprocessing within five
 stratified training folds and selects by accuracy.
 Logistic regression compares unadjusted, balanced class weights, and SMOTENC
@@ -45,3 +47,4 @@ parameter search. It evaluates the model on the test set at a threshold of
 the run; '--ratio-features' is enabled by default. The model, summary, and (unless skipped) test metrics are written to
 `data/processed/gradient_boosting/` by default; use `--output-dir` to choose
 another location. Consecutive run outcomes are appended for threshold analysis.
+Run `python src/3.2_gradient_fairness_evaluation.py` to produce the final fairness evaluation.
