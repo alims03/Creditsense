@@ -3,10 +3,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency
+from imblearn.pipeline import Pipeline
 from sklearn.ensemble import GradientBoostingClassifier
 from sklearn.inspection import permutation_importance
 from sklearn.model_selection import train_test_split
-from sklearn.pipeline import Pipeline
 
 from preprocessing import (
     EXCLUDED_FROM_MODEL,
@@ -49,12 +49,17 @@ X_fit, X_val, y_fit, y_val = train_test_split(
     X, y, test_size=0.25, stratify=y, random_state=42
 )
 
-# Illustrative model: replace with your selected model configuration.
 model = Pipeline([
     ("preprocessing", make_tree_preprocessor()),
+    ("smote", "passthrough"),
     ("encode", make_model_encoder()),
-    ("classifier", GradientBoostingClassifier(random_state=42)),
+    ("classifier", GradientBoostingClassifier(random_state=32)),
 ])
+model.set_params(
+    preprocessing__ratio_features=True,
+    classifier__max_depth=3,
+    classifier__n_estimators=200,
+)
 model.fit(X_fit, y_fit)
 
 preprocessor = model.named_steps["preprocessing"]
