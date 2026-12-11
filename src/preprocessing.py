@@ -100,7 +100,9 @@ class CreditPreprocessor(TransformerMixin, BaseEstimator):
         self.categories_ = {column: set(df[column].dropna()) for column in MODEL_NOMINAL_COLUMNS}
         prepared = self._prepare(X)
         model = self._model_columns(prepared)
-        self.scaled_columns_ = NUMERIC_COLUMNS.copy()
+        self.scaled_columns_ = [
+            column for column in NUMERIC_COLUMNS if column not in EXCLUDED_FROM_MODEL
+        ]
         if self.affordability_features:
             self.scaled_columns_.append("monthly_disposable_income_gbp")
         if self.ratio_features:
