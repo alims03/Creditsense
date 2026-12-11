@@ -7,12 +7,12 @@
 ## A prototype for an explainable algorithm to predict and assist in the credit approval process
 <img align="left" width="40" height="40" src="resources/colab_icon.png" alt="Resume application project app icon">
 
-## [Colab Applicant Approval Form](colab.research.google.com/drive/12ETrh50P7ltxssYjNezeIlnfkMCBNOB7?usp=sharing)
+## [Colab Applicant Approval Form](https://colab.research.google.com/drive/12ETrh50P7ltxssYjNezeIlnfkMCBNOB7?usp=sharing)
 
 Model preprocessing excludes `sex`, `marital_status`, `residency_status`,
-`application_channel`, `region`, `loan_purpose`, `has_guarantor`, and
+`application_channel`, `region`, `loan_purpose`, `has_guarantor`, `num_dependents`, and
 `checking_account_status`, including their missingness indicators. These fields
-remain in the fairness screening output and are available for auditing. The models are 
+remain in the fairness screening output and are available for auditing.
 
 Run `python src/1.0_pipeline.py` to begin the initial preprocessing and fairness screening
 
