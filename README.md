@@ -4,7 +4,10 @@
 
 # Meridian CreditSense Repository
 
-A prototype for an explainable algorithm to predict and assist in the credit approval process
+## A prototype for an explainable algorithm to predict and assist in the credit approval process
+<img align="left" width="40" height="40" src="resources/colab_icon.png" alt="Resume application project app icon">
+
+## [Colab Applicant Approval Form](colab.research.google.com/drive/12ETrh50P7ltxssYjNezeIlnfkMCBNOB7?usp=sharing)
 
 Model preprocessing excludes `sex`, `marital_status`, `residency_status`,
 `application_channel`, `region`, `loan_purpose`, `has_guarantor`, and
